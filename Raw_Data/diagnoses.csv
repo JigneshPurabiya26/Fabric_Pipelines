@@ -1,0 +1,2001 @@
+diagnosis_id|encounter_id|icd10_code|description
+DX000001|E000001|N39.0|Urinary tract infection
+DX000002|E000002|M54.50|Low back pain
+DX000003|E000003|E11.9|Type 2 diabetes
+DX000004|E000004|N39.0|Urinary tract infection
+DX000005|E000005|N39.0|Urinary tract infection
+DX000006|E000006|M54.50|Low back pain
+DX000007|E000007|J06.9|Upper respiratory infection
+DX000008|E000008|J06.9|Upper respiratory infection
+DX000009|E000009|J45.909|Asthma
+DX000010|E000010|M54.50|Low back pain
+DX000011|E000011|N39.0|Urinary tract infection
+DX000012|E000012|E11.9|Type 2 diabetes
+DX000013|E000013|M54.50|Low back pain
+DX000014|E000014|J06.9|Upper respiratory infection
+DX000015|E000015|N39.0|Urinary tract infection
+DX000016|E000016|M54.50|Low back pain
+DX000017|E000017|J06.9|Upper respiratory infection
+DX000018|E000018|M54.50|Low back pain
+DX000019|E000019|M54.50|Low back pain
+DX000020|E000020|E11.9|Type 2 diabetes
+DX000021|E000021|J45.909|Asthma
+DX000022|E000022|J45.909|Asthma
+DX000023|E000023|J45.909|Asthma
+DX000024|E000024|E11.9|Type 2 diabetes
+DX000025|E000025|E11.9|Type 2 diabetes
+DX000026|E000026|J06.9|Upper respiratory infection
+DX000027|E000027|N39.0|Urinary tract infection
+DX000028|E000028|M54.50|Low back pain
+DX000029|E000029|J45.909|Asthma
+DX000030|E000030|J06.9|Upper respiratory infection
+DX000031|E000031|N39.0|Urinary tract infection
+DX000032|E000032|E11.9|Type 2 diabetes
+DX000033|E000033|M54.50|Low back pain
+DX000034|E000034|M54.50|Low back pain
+DX000035|E000035|N39.0|Urinary tract infection
+DX000036|E000036|I10|Hypertension
+DX000037|E000037|J45.909|Asthma
+DX000038|E000038|M54.50|Low back pain
+DX000039|E000039|N39.0|Urinary tract infection
+DX000040|E000040|J45.909|Asthma
+DX000041|E000041|N39.0|Urinary tract infection
+DX000042|E000042|N39.0|Urinary tract infection
+DX000043|E000043|I10|Hypertension
+DX000044|E000044|M54.50|Low back pain
+DX000045|E000045|E11.9|Type 2 diabetes
+DX000046|E000046|M54.50|Low back pain
+DX000047|E000047|J45.909|Asthma
+DX000048|E000048|E11.9|Type 2 diabetes
+DX000049|E000049|J45.909|Asthma
+DX000050|E000050|J06.9|Upper respiratory infection
+DX000051|E000051|J45.909|Asthma
+DX000052|E000052|I10|Hypertension
+DX000053|E000053|J45.909|Asthma
+DX000054|E000054|I10|Hypertension
+DX000055|E000055|I10|Hypertension
+DX000056|E000056|J06.9|Upper respiratory infection
+DX000057|E000057|M54.50|Low back pain
+DX000058|E000058|M54.50|Low back pain
+DX000059|E000059|J45.909|Asthma
+DX000060|E000060|J06.9|Upper respiratory infection
+DX000061|E000061|J06.9|Upper respiratory infection
+DX000062|E000062|J45.909|Asthma
+DX000063|E000063|J45.909|Asthma
+DX000064|E000064|N39.0|Urinary tract infection
+DX000065|E000065|M54.50|Low back pain
+DX000066|E000066|N39.0|Urinary tract infection
+DX000067|E000067|E11.9|Type 2 diabetes
+DX000068|E000068|E11.9|Type 2 diabetes
+DX000069|E000069|J45.909|Asthma
+DX000070|E000070|N39.0|Urinary tract infection
+DX000071|E000071|J06.9|Upper respiratory infection
+DX000072|E000072|I10|Hypertension
+DX000073|E000073|J45.909|Asthma
+DX000074|E000074|J45.909|Asthma
+DX000075|E000075|J06.9|Upper respiratory infection
+DX000076|E000076|N39.0|Urinary tract infection
+DX000077|E000077|N39.0|Urinary tract infection
+DX000078|E000078|I10|Hypertension
+DX000079|E000079|J06.9|Upper respiratory infection
+DX000080|E000080|J06.9|Upper respiratory infection
+DX000081|E000081|E11.9|Type 2 diabetes
+DX000082|E000082|E11.9|Type 2 diabetes
+DX000083|E000083|N39.0|Urinary tract infection
+DX000084|E000084|E11.9|Type 2 diabetes
+DX000085|E000085|E11.9|Type 2 diabetes
+DX000086|E000086|M54.50|Low back pain
+DX000087|E000087|I10|Hypertension
+DX000088|E000088|M54.50|Low back pain
+DX000089|E000089|E11.9|Type 2 diabetes
+DX000090|E000090|E11.9|Type 2 diabetes
+DX000091|E000091|I10|Hypertension
+DX000092|E000092|J06.9|Upper respiratory infection
+DX000093|E000093|M54.50|Low back pain
+DX000094|E000094|E11.9|Type 2 diabetes
+DX000095|E000095|M54.50|Low back pain
+DX000096|E000096|N39.0|Urinary tract infection
+DX000097|E000097|M54.50|Low back pain
+DX000098|E000098|E11.9|Type 2 diabetes
+DX000099|E000099|E11.9|Type 2 diabetes
+DX000100|E000100|M54.50|Low back pain
+DX000101|E000101|E11.9|Type 2 diabetes
+DX000102|E000102|I10|Hypertension
+DX000103|E000103|E11.9|Type 2 diabetes
+DX000104|E000104|J45.909|Asthma
+DX000105|E000105|E11.9|Type 2 diabetes
+DX000106|E000106|J06.9|Upper respiratory infection
+DX000107|E000107|J06.9|Upper respiratory infection
+DX000108|E000108|N39.0|Urinary tract infection
+DX000109|E000109|M54.50|Low back pain
+DX000110|E000110|I10|Hypertension
+DX000111|E000111|J06.9|Upper respiratory infection
+DX000112|E000112|M54.50|Low back pain
+DX000113|E000113|N39.0|Urinary tract infection
+DX000114|E000114|I10|Hypertension
+DX000115|E000115|J45.909|Asthma
+DX000116|E000116|E11.9|Type 2 diabetes
+DX000117|E000117|J06.9|Upper respiratory infection
+DX000118|E000118|E11.9|Type 2 diabetes
+DX000119|E000119|M54.50|Low back pain
+DX000120|E000120|E11.9|Type 2 diabetes
+DX000121|E000121|I10|Hypertension
+DX000122|E000122|E11.9|Type 2 diabetes
+DX000123|E000123|E11.9|Type 2 diabetes
+DX000124|E000124|N39.0|Urinary tract infection
+DX000125|E000125|E11.9|Type 2 diabetes
+DX000126|E000126|M54.50|Low back pain
+DX000127|E000127|M54.50|Low back pain
+DX000128|E000128|J06.9|Upper respiratory infection
+DX000129|E000129|M54.50|Low back pain
+DX000130|E000130|N39.0|Urinary tract infection
+DX000131|E000131|I10|Hypertension
+DX000132|E000132|J06.9|Upper respiratory infection
+DX000133|E000133|E11.9|Type 2 diabetes
+DX000134|E000134|N39.0|Urinary tract infection
+DX000135|E000135|J06.9|Upper respiratory infection
+DX000136|E000136|J06.9|Upper respiratory infection
+DX000137|E000137|N39.0|Urinary tract infection
+DX000138|E000138|J45.909|Asthma
+DX000139|E000139|N39.0|Urinary tract infection
+DX000140|E000140|M54.50|Low back pain
+DX000141|E000141|N39.0|Urinary tract infection
+DX000142|E000142|I10|Hypertension
+DX000143|E000143|E11.9|Type 2 diabetes
+DX000144|E000144|I10|Hypertension
+DX000145|E000145|J45.909|Asthma
+DX000146|E000146|M54.50|Low back pain
+DX000147|E000147|I10|Hypertension
+DX000148|E000148|J45.909|Asthma
+DX000149|E000149|N39.0|Urinary tract infection
+DX000150|E000150|M54.50|Low back pain
+DX000151|E000151|J45.909|Asthma
+DX000152|E000152|N39.0|Urinary tract infection
+DX000153|E000153|M54.50|Low back pain
+DX000154|E000154|M54.50|Low back pain
+DX000155|E000155|N39.0|Urinary tract infection
+DX000156|E000156|N39.0|Urinary tract infection
+DX000157|E000157|J45.909|Asthma
+DX000158|E000158|N39.0|Urinary tract infection
+DX000159|E000159|E11.9|Type 2 diabetes
+DX000160|E000160|N39.0|Urinary tract infection
+DX000161|E000161|J45.909|Asthma
+DX000162|E000162|E11.9|Type 2 diabetes
+DX000163|E000163|J06.9|Upper respiratory infection
+DX000164|E000164|J45.909|Asthma
+DX000165|E000165|N39.0|Urinary tract infection
+DX000166|E000166|J45.909|Asthma
+DX000167|E000167|J45.909|Asthma
+DX000168|E000168|N39.0|Urinary tract infection
+DX000169|E000169|N39.0|Urinary tract infection
+DX000170|E000170|J45.909|Asthma
+DX000171|E000171|E11.9|Type 2 diabetes
+DX000172|E000172|N39.0|Urinary tract infection
+DX000173|E000173|J06.9|Upper respiratory infection
+DX000174|E000174|E11.9|Type 2 diabetes
+DX000175|E000175|E11.9|Type 2 diabetes
+DX000176|E000176|M54.50|Low back pain
+DX000177|E000177|M54.50|Low back pain
+DX000178|E000178|M54.50|Low back pain
+DX000179|E000179|J06.9|Upper respiratory infection
+DX000180|E000180|J06.9|Upper respiratory infection
+DX000181|E000181|N39.0|Urinary tract infection
+DX000182|E000182|I10|Hypertension
+DX000183|E000183|N39.0|Urinary tract infection
+DX000184|E000184|M54.50|Low back pain
+DX000185|E000185|E11.9|Type 2 diabetes
+DX000186|E000186|M54.50|Low back pain
+DX000187|E000187|N39.0|Urinary tract infection
+DX000188|E000188|I10|Hypertension
+DX000189|E000189|N39.0|Urinary tract infection
+DX000190|E000190|M54.50|Low back pain
+DX000191|E000191|J06.9|Upper respiratory infection
+DX000192|E000192|M54.50|Low back pain
+DX000193|E000193|I10|Hypertension
+DX000194|E000194|J45.909|Asthma
+DX000195|E000195|J45.909|Asthma
+DX000196|E000196|M54.50|Low back pain
+DX000197|E000197|I10|Hypertension
+DX000198|E000198|N39.0|Urinary tract infection
+DX000199|E000199|N39.0|Urinary tract infection
+DX000200|E000200|J45.909|Asthma
+DX000201|E000201|N39.0|Urinary tract infection
+DX000202|E000202|E11.9|Type 2 diabetes
+DX000203|E000203|E11.9|Type 2 diabetes
+DX000204|E000204|I10|Hypertension
+DX000205|E000205|J45.909|Asthma
+DX000206|E000206|J45.909|Asthma
+DX000207|E000207|E11.9|Type 2 diabetes
+DX000208|E000208|E11.9|Type 2 diabetes
+DX000209|E000209|J06.9|Upper respiratory infection
+DX000210|E000210|I10|Hypertension
+DX000211|E000211|J06.9|Upper respiratory infection
+DX000212|E000212|J45.909|Asthma
+DX000213|E000213|E11.9|Type 2 diabetes
+DX000214|E000214|I10|Hypertension
+DX000215|E000215|M54.50|Low back pain
+DX000216|E000216|M54.50|Low back pain
+DX000217|E000217|J45.909|Asthma
+DX000218|E000218|M54.50|Low back pain
+DX000219|E000219|J45.909|Asthma
+DX000220|E000220|N39.0|Urinary tract infection
+DX000221|E000221|J45.909|Asthma
+DX000222|E000222|N39.0|Urinary tract infection
+DX000223|E000223|J06.9|Upper respiratory infection
+DX000224|E000224|N39.0|Urinary tract infection
+DX000225|E000225|E11.9|Type 2 diabetes
+DX000226|E000226|J45.909|Asthma
+DX000227|E000227|E11.9|Type 2 diabetes
+DX000228|E000228|I10|Hypertension
+DX000229|E000229|N39.0|Urinary tract infection
+DX000230|E000230|E11.9|Type 2 diabetes
+DX000231|E000231|I10|Hypertension
+DX000232|E000232|J06.9|Upper respiratory infection
+DX000233|E000233|J45.909|Asthma
+DX000234|E000234|I10|Hypertension
+DX000235|E000235|E11.9|Type 2 diabetes
+DX000236|E000236|E11.9|Type 2 diabetes
+DX000237|E000237|J45.909|Asthma
+DX000238|E000238|J45.909|Asthma
+DX000239|E000239|E11.9|Type 2 diabetes
+DX000240|E000240|I10|Hypertension
+DX000241|E000241|J45.909|Asthma
+DX000242|E000242|J06.9|Upper respiratory infection
+DX000243|E000243|J45.909|Asthma
+DX000244|E000244|I10|Hypertension
+DX000245|E000245|J06.9|Upper respiratory infection
+DX000246|E000246|M54.50|Low back pain
+DX000247|E000247|M54.50|Low back pain
+DX000248|E000248|N39.0|Urinary tract infection
+DX000249|E000249|N39.0|Urinary tract infection
+DX000250|E000250|J45.909|Asthma
+DX000251|E000251|I10|Hypertension
+DX000252|E000252|E11.9|Type 2 diabetes
+DX000253|E000253|J06.9|Upper respiratory infection
+DX000254|E000254|J06.9|Upper respiratory infection
+DX000255|E000255|N39.0|Urinary tract infection
+DX000256|E000256|M54.50|Low back pain
+DX000257|E000257|E11.9|Type 2 diabetes
+DX000258|E000258|E11.9|Type 2 diabetes
+DX000259|E000259|J45.909|Asthma
+DX000260|E000260|N39.0|Urinary tract infection
+DX000261|E000261|J06.9|Upper respiratory infection
+DX000262|E000262|I10|Hypertension
+DX000263|E000263|E11.9|Type 2 diabetes
+DX000264|E000264|I10|Hypertension
+DX000265|E000265|N39.0|Urinary tract infection
+DX000266|E000266|I10|Hypertension
+DX000267|E000267|N39.0|Urinary tract infection
+DX000268|E000268|J45.909|Asthma
+DX000269|E000269|E11.9|Type 2 diabetes
+DX000270|E000270|M54.50|Low back pain
+DX000271|E000271|J06.9|Upper respiratory infection
+DX000272|E000272|J45.909|Asthma
+DX000273|E000273|I10|Hypertension
+DX000274|E000274|I10|Hypertension
+DX000275|E000275|E11.9|Type 2 diabetes
+DX000276|E000276|E11.9|Type 2 diabetes
+DX000277|E000277|I10|Hypertension
+DX000278|E000278|N39.0|Urinary tract infection
+DX000279|E000279|E11.9|Type 2 diabetes
+DX000280|E000280|E11.9|Type 2 diabetes
+DX000281|E000281|E11.9|Type 2 diabetes
+DX000282|E000282|N39.0|Urinary tract infection
+DX000283|E000283|M54.50|Low back pain
+DX000284|E000284|E11.9|Type 2 diabetes
+DX000285|E000285|M54.50|Low back pain
+DX000286|E000286|N39.0|Urinary tract infection
+DX000287|E000287|N39.0|Urinary tract infection
+DX000288|E000288|J06.9|Upper respiratory infection
+DX000289|E000289|J06.9|Upper respiratory infection
+DX000290|E000290|J45.909|Asthma
+DX000291|E000291|E11.9|Type 2 diabetes
+DX000292|E000292|M54.50|Low back pain
+DX000293|E000293|E11.9|Type 2 diabetes
+DX000294|E000294|J06.9|Upper respiratory infection
+DX000295|E000295|N39.0|Urinary tract infection
+DX000296|E000296|N39.0|Urinary tract infection
+DX000297|E000297|N39.0|Urinary tract infection
+DX000298|E000298|M54.50|Low back pain
+DX000299|E000299|M54.50|Low back pain
+DX000300|E000300|E11.9|Type 2 diabetes
+DX000301|E000301|M54.50|Low back pain
+DX000302|E000302|M54.50|Low back pain
+DX000303|E000303|M54.50|Low back pain
+DX000304|E000304|J45.909|Asthma
+DX000305|E000305|J06.9|Upper respiratory infection
+DX000306|E000306|I10|Hypertension
+DX000307|E000307|E11.9|Type 2 diabetes
+DX000308|E000308|I10|Hypertension
+DX000309|E000309|J06.9|Upper respiratory infection
+DX000310|E000310|E11.9|Type 2 diabetes
+DX000311|E000311|N39.0|Urinary tract infection
+DX000312|E000312|I10|Hypertension
+DX000313|E000313|E11.9|Type 2 diabetes
+DX000314|E000314|M54.50|Low back pain
+DX000315|E000315|I10|Hypertension
+DX000316|E000316|N39.0|Urinary tract infection
+DX000317|E000317|E11.9|Type 2 diabetes
+DX000318|E000318|N39.0|Urinary tract infection
+DX000319|E000319|E11.9|Type 2 diabetes
+DX000320|E000320|I10|Hypertension
+DX000321|E000321|M54.50|Low back pain
+DX000322|E000322|J06.9|Upper respiratory infection
+DX000323|E000323|J06.9|Upper respiratory infection
+DX000324|E000324|N39.0|Urinary tract infection
+DX000325|E000325|J45.909|Asthma
+DX000326|E000326|J45.909|Asthma
+DX000327|E000327|E11.9|Type 2 diabetes
+DX000328|E000328|M54.50|Low back pain
+DX000329|E000329|I10|Hypertension
+DX000330|E000330|N39.0|Urinary tract infection
+DX000331|E000331|J45.909|Asthma
+DX000332|E000332|N39.0|Urinary tract infection
+DX000333|E000333|J45.909|Asthma
+DX000334|E000334|J06.9|Upper respiratory infection
+DX000335|E000335|J45.909|Asthma
+DX000336|E000336|I10|Hypertension
+DX000337|E000337|N39.0|Urinary tract infection
+DX000338|E000338|J06.9|Upper respiratory infection
+DX000339|E000339|M54.50|Low back pain
+DX000340|E000340|M54.50|Low back pain
+DX000341|E000341|M54.50|Low back pain
+DX000342|E000342|J06.9|Upper respiratory infection
+DX000343|E000343|J06.9|Upper respiratory infection
+DX000344|E000344|J06.9|Upper respiratory infection
+DX000345|E000345|I10|Hypertension
+DX000346|E000346|N39.0|Urinary tract infection
+DX000347|E000347|J06.9|Upper respiratory infection
+DX000348|E000348|I10|Hypertension
+DX000349|E000349|J06.9|Upper respiratory infection
+DX000350|E000350|E11.9|Type 2 diabetes
+DX000351|E000351|J06.9|Upper respiratory infection
+DX000352|E000352|I10|Hypertension
+DX000353|E000353|M54.50|Low back pain
+DX000354|E000354|J45.909|Asthma
+DX000355|E000355|J06.9|Upper respiratory infection
+DX000356|E000356|J06.9|Upper respiratory infection
+DX000357|E000357|N39.0|Urinary tract infection
+DX000358|E000358|E11.9|Type 2 diabetes
+DX000359|E000359|M54.50|Low back pain
+DX000360|E000360|J45.909|Asthma
+DX000361|E000361|I10|Hypertension
+DX000362|E000362|J45.909|Asthma
+DX000363|E000363|J06.9|Upper respiratory infection
+DX000364|E000364|M54.50|Low back pain
+DX000365|E000365|M54.50|Low back pain
+DX000366|E000366|E11.9|Type 2 diabetes
+DX000367|E000367|N39.0|Urinary tract infection
+DX000368|E000368|N39.0|Urinary tract infection
+DX000369|E000369|N39.0|Urinary tract infection
+DX000370|E000370|J45.909|Asthma
+DX000371|E000371|N39.0|Urinary tract infection
+DX000372|E000372|J06.9|Upper respiratory infection
+DX000373|E000373|M54.50|Low back pain
+DX000374|E000374|J45.909|Asthma
+DX000375|E000375|J45.909|Asthma
+DX000376|E000376|J06.9|Upper respiratory infection
+DX000377|E000377|N39.0|Urinary tract infection
+DX000378|E000378|I10|Hypertension
+DX000379|E000379|J06.9|Upper respiratory infection
+DX000380|E000380|N39.0|Urinary tract infection
+DX000381|E000381|J06.9|Upper respiratory infection
+DX000382|E000382|E11.9|Type 2 diabetes
+DX000383|E000383|J06.9|Upper respiratory infection
+DX000384|E000384|N39.0|Urinary tract infection
+DX000385|E000385|E11.9|Type 2 diabetes
+DX000386|E000386|J06.9|Upper respiratory infection
+DX000387|E000387|I10|Hypertension
+DX000388|E000388|E11.9|Type 2 diabetes
+DX000389|E000389|N39.0|Urinary tract infection
+DX000390|E000390|J45.909|Asthma
+DX000391|E000391|N39.0|Urinary tract infection
+DX000392|E000392|J06.9|Upper respiratory infection
+DX000393|E000393|M54.50|Low back pain
+DX000394|E000394|J06.9|Upper respiratory infection
+DX000395|E000395|M54.50|Low back pain
+DX000396|E000396|M54.50|Low back pain
+DX000397|E000397|J06.9|Upper respiratory infection
+DX000398|E000398|M54.50|Low back pain
+DX000399|E000399|J45.909|Asthma
+DX000400|E000400|M54.50|Low back pain
+DX000401|E000401|J06.9|Upper respiratory infection
+DX000402|E000402|J45.909|Asthma
+DX000403|E000403|J06.9|Upper respiratory infection
+DX000404|E000404|J06.9|Upper respiratory infection
+DX000405|E000405|M54.50|Low back pain
+DX000406|E000406|J06.9|Upper respiratory infection
+DX000407|E000407|J45.909|Asthma
+DX000408|E000408|I10|Hypertension
+DX000409|E000409|M54.50|Low back pain
+DX000410|E000410|N39.0|Urinary tract infection
+DX000411|E000411|E11.9|Type 2 diabetes
+DX000412|E000412|J45.909|Asthma
+DX000413|E000413|M54.50|Low back pain
+DX000414|E000414|N39.0|Urinary tract infection
+DX000415|E000415|I10|Hypertension
+DX000416|E000416|J06.9|Upper respiratory infection
+DX000417|E000417|E11.9|Type 2 diabetes
+DX000418|E000418|N39.0|Urinary tract infection
+DX000419|E000419|I10|Hypertension
+DX000420|E000420|M54.50|Low back pain
+DX000421|E000421|E11.9|Type 2 diabetes
+DX000422|E000422|J06.9|Upper respiratory infection
+DX000423|E000423|I10|Hypertension
+DX000424|E000424|M54.50|Low back pain
+DX000425|E000425|N39.0|Urinary tract infection
+DX000426|E000426|E11.9|Type 2 diabetes
+DX000427|E000427|N39.0|Urinary tract infection
+DX000428|E000428|J45.909|Asthma
+DX000429|E000429|I10|Hypertension
+DX000430|E000430|N39.0|Urinary tract infection
+DX000431|E000431|J06.9|Upper respiratory infection
+DX000432|E000432|N39.0|Urinary tract infection
+DX000433|E000433|J06.9|Upper respiratory infection
+DX000434|E000434|N39.0|Urinary tract infection
+DX000435|E000435|E11.9|Type 2 diabetes
+DX000436|E000436|N39.0|Urinary tract infection
+DX000437|E000437|E11.9|Type 2 diabetes
+DX000438|E000438|J45.909|Asthma
+DX000439|E000439|E11.9|Type 2 diabetes
+DX000440|E000440|J45.909|Asthma
+DX000441|E000441|N39.0|Urinary tract infection
+DX000442|E000442|M54.50|Low back pain
+DX000443|E000443|J06.9|Upper respiratory infection
+DX000444|E000444|M54.50|Low back pain
+DX000445|E000445|J06.9|Upper respiratory infection
+DX000446|E000446|N39.0|Urinary tract infection
+DX000447|E000447|M54.50|Low back pain
+DX000448|E000448|N39.0|Urinary tract infection
+DX000449|E000449|I10|Hypertension
+DX000450|E000450|E11.9|Type 2 diabetes
+DX000451|E000451|E11.9|Type 2 diabetes
+DX000452|E000452|N39.0|Urinary tract infection
+DX000453|E000453|N39.0|Urinary tract infection
+DX000454|E000454|N39.0|Urinary tract infection
+DX000455|E000455|J06.9|Upper respiratory infection
+DX000456|E000456|M54.50|Low back pain
+DX000457|E000457|I10|Hypertension
+DX000458|E000458|I10|Hypertension
+DX000459|E000459|J45.909|Asthma
+DX000460|E000460|M54.50|Low back pain
+DX000461|E000461|J06.9|Upper respiratory infection
+DX000462|E000462|M54.50|Low back pain
+DX000463|E000463|N39.0|Urinary tract infection
+DX000464|E000464|J45.909|Asthma
+DX000465|E000465|M54.50|Low back pain
+DX000466|E000466|N39.0|Urinary tract infection
+DX000467|E000467|N39.0|Urinary tract infection
+DX000468|E000468|I10|Hypertension
+DX000469|E000469|J45.909|Asthma
+DX000470|E000470|E11.9|Type 2 diabetes
+DX000471|E000471|M54.50|Low back pain
+DX000472|E000472|M54.50|Low back pain
+DX000473|E000473|E11.9|Type 2 diabetes
+DX000474|E000474|J45.909|Asthma
+DX000475|E000475|N39.0|Urinary tract infection
+DX000476|E000476|M54.50|Low back pain
+DX000477|E000477|J45.909|Asthma
+DX000478|E000478|E11.9|Type 2 diabetes
+DX000479|E000479|J06.9|Upper respiratory infection
+DX000480|E000480|N39.0|Urinary tract infection
+DX000481|E000481|M54.50|Low back pain
+DX000482|E000482|E11.9|Type 2 diabetes
+DX000483|E000483|N39.0|Urinary tract infection
+DX000484|E000484|I10|Hypertension
+DX000485|E000485|N39.0|Urinary tract infection
+DX000486|E000486|I10|Hypertension
+DX000487|E000487|J06.9|Upper respiratory infection
+DX000488|E000488|M54.50|Low back pain
+DX000489|E000489|I10|Hypertension
+DX000490|E000490|E11.9|Type 2 diabetes
+DX000491|E000491|J06.9|Upper respiratory infection
+DX000492|E000492|E11.9|Type 2 diabetes
+DX000493|E000493|E11.9|Type 2 diabetes
+DX000494|E000494|J45.909|Asthma
+DX000495|E000495|E11.9|Type 2 diabetes
+DX000496|E000496|I10|Hypertension
+DX000497|E000497|J45.909|Asthma
+DX000498|E000498|I10|Hypertension
+DX000499|E000499|J45.909|Asthma
+DX000500|E000500|J06.9|Upper respiratory infection
+DX000501|E000501|M54.50|Low back pain
+DX000502|E000502|N39.0|Urinary tract infection
+DX000503|E000503|E11.9|Type 2 diabetes
+DX000504|E000504|I10|Hypertension
+DX000505|E000505|I10|Hypertension
+DX000506|E000506|I10|Hypertension
+DX000507|E000507|N39.0|Urinary tract infection
+DX000508|E000508|I10|Hypertension
+DX000509|E000509|J45.909|Asthma
+DX000510|E000510|I10|Hypertension
+DX000511|E000511|J45.909|Asthma
+DX000512|E000512|E11.9|Type 2 diabetes
+DX000513|E000513|E11.9|Type 2 diabetes
+DX000514|E000514|N39.0|Urinary tract infection
+DX000515|E000515|I10|Hypertension
+DX000516|E000516|I10|Hypertension
+DX000517|E000517|I10|Hypertension
+DX000518|E000518|J45.909|Asthma
+DX000519|E000519|M54.50|Low back pain
+DX000520|E000520|N39.0|Urinary tract infection
+DX000521|E000521|J06.9|Upper respiratory infection
+DX000522|E000522|E11.9|Type 2 diabetes
+DX000523|E000523|M54.50|Low back pain
+DX000524|E000524|M54.50|Low back pain
+DX000525|E000525|J45.909|Asthma
+DX000526|E000526|I10|Hypertension
+DX000527|E000527|E11.9|Type 2 diabetes
+DX000528|E000528|N39.0|Urinary tract infection
+DX000529|E000529|M54.50|Low back pain
+DX000530|E000530|J45.909|Asthma
+DX000531|E000531|J45.909|Asthma
+DX000532|E000532|J06.9|Upper respiratory infection
+DX000533|E000533|I10|Hypertension
+DX000534|E000534|N39.0|Urinary tract infection
+DX000535|E000535|E11.9|Type 2 diabetes
+DX000536|E000536|E11.9|Type 2 diabetes
+DX000537|E000537|M54.50|Low back pain
+DX000538|E000538|I10|Hypertension
+DX000539|E000539|M54.50|Low back pain
+DX000540|E000540|M54.50|Low back pain
+DX000541|E000541|E11.9|Type 2 diabetes
+DX000542|E000542|N39.0|Urinary tract infection
+DX000543|E000543|I10|Hypertension
+DX000544|E000544|I10|Hypertension
+DX000545|E000545|J45.909|Asthma
+DX000546|E000546|J06.9|Upper respiratory infection
+DX000547|E000547|M54.50|Low back pain
+DX000548|E000548|E11.9|Type 2 diabetes
+DX000549|E000549|I10|Hypertension
+DX000550|E000550|J06.9|Upper respiratory infection
+DX000551|E000551|E11.9|Type 2 diabetes
+DX000552|E000552|J45.909|Asthma
+DX000553|E000553|M54.50|Low back pain
+DX000554|E000554|M54.50|Low back pain
+DX000555|E000555|E11.9|Type 2 diabetes
+DX000556|E000556|J45.909|Asthma
+DX000557|E000557|E11.9|Type 2 diabetes
+DX000558|E000558|N39.0|Urinary tract infection
+DX000559|E000559|I10|Hypertension
+DX000560|E000560|N39.0|Urinary tract infection
+DX000561|E000561|J06.9|Upper respiratory infection
+DX000562|E000562|J45.909|Asthma
+DX000563|E000563|I10|Hypertension
+DX000564|E000564|M54.50|Low back pain
+DX000565|E000565|J06.9|Upper respiratory infection
+DX000566|E000566|J06.9|Upper respiratory infection
+DX000567|E000567|M54.50|Low back pain
+DX000568|E000568|J45.909|Asthma
+DX000569|E000569|E11.9|Type 2 diabetes
+DX000570|E000570|N39.0|Urinary tract infection
+DX000571|E000571|N39.0|Urinary tract infection
+DX000572|E000572|J06.9|Upper respiratory infection
+DX000573|E000573|I10|Hypertension
+DX000574|E000574|I10|Hypertension
+DX000575|E000575|M54.50|Low back pain
+DX000576|E000576|J06.9|Upper respiratory infection
+DX000577|E000577|N39.0|Urinary tract infection
+DX000578|E000578|M54.50|Low back pain
+DX000579|E000579|E11.9|Type 2 diabetes
+DX000580|E000580|J06.9|Upper respiratory infection
+DX000581|E000581|E11.9|Type 2 diabetes
+DX000582|E000582|I10|Hypertension
+DX000583|E000583|J45.909|Asthma
+DX000584|E000584|J45.909|Asthma
+DX000585|E000585|M54.50|Low back pain
+DX000586|E000586|J06.9|Upper respiratory infection
+DX000587|E000587|M54.50|Low back pain
+DX000588|E000588|M54.50|Low back pain
+DX000589|E000589|E11.9|Type 2 diabetes
+DX000590|E000590|J45.909|Asthma
+DX000591|E000591|J06.9|Upper respiratory infection
+DX000592|E000592|M54.50|Low back pain
+DX000593|E000593|I10|Hypertension
+DX000594|E000594|M54.50|Low back pain
+DX000595|E000595|M54.50|Low back pain
+DX000596|E000596|J45.909|Asthma
+DX000597|E000597|I10|Hypertension
+DX000598|E000598|M54.50|Low back pain
+DX000599|E000599|M54.50|Low back pain
+DX000600|E000600|N39.0|Urinary tract infection
+DX000601|E000601|I10|Hypertension
+DX000602|E000602|I10|Hypertension
+DX000603|E000603|E11.9|Type 2 diabetes
+DX000604|E000604|J06.9|Upper respiratory infection
+DX000605|E000605|I10|Hypertension
+DX000606|E000606|N39.0|Urinary tract infection
+DX000607|E000607|E11.9|Type 2 diabetes
+DX000608|E000608|J06.9|Upper respiratory infection
+DX000609|E000609|J45.909|Asthma
+DX000610|E000610|E11.9|Type 2 diabetes
+DX000611|E000611|E11.9|Type 2 diabetes
+DX000612|E000612|E11.9|Type 2 diabetes
+DX000613|E000613|J06.9|Upper respiratory infection
+DX000614|E000614|I10|Hypertension
+DX000615|E000615|E11.9|Type 2 diabetes
+DX000616|E000616|N39.0|Urinary tract infection
+DX000617|E000617|J06.9|Upper respiratory infection
+DX000618|E000618|N39.0|Urinary tract infection
+DX000619|E000619|I10|Hypertension
+DX000620|E000620|J06.9|Upper respiratory infection
+DX000621|E000621|N39.0|Urinary tract infection
+DX000622|E000622|I10|Hypertension
+DX000623|E000623|I10|Hypertension
+DX000624|E000624|N39.0|Urinary tract infection
+DX000625|E000625|I10|Hypertension
+DX000626|E000626|I10|Hypertension
+DX000627|E000627|J06.9|Upper respiratory infection
+DX000628|E000628|J45.909|Asthma
+DX000629|E000629|I10|Hypertension
+DX000630|E000630|J06.9|Upper respiratory infection
+DX000631|E000631|J45.909|Asthma
+DX000632|E000632|E11.9|Type 2 diabetes
+DX000633|E000633|M54.50|Low back pain
+DX000634|E000634|M54.50|Low back pain
+DX000635|E000635|N39.0|Urinary tract infection
+DX000636|E000636|J06.9|Upper respiratory infection
+DX000637|E000637|I10|Hypertension
+DX000638|E000638|I10|Hypertension
+DX000639|E000639|J45.909|Asthma
+DX000640|E000640|I10|Hypertension
+DX000641|E000641|J45.909|Asthma
+DX000642|E000642|E11.9|Type 2 diabetes
+DX000643|E000643|E11.9|Type 2 diabetes
+DX000644|E000644|M54.50|Low back pain
+DX000645|E000645|J06.9|Upper respiratory infection
+DX000646|E000646|M54.50|Low back pain
+DX000647|E000647|I10|Hypertension
+DX000648|E000648|N39.0|Urinary tract infection
+DX000649|E000649|J06.9|Upper respiratory infection
+DX000650|E000650|M54.50|Low back pain
+DX000651|E000651|I10|Hypertension
+DX000652|E000652|I10|Hypertension
+DX000653|E000653|J06.9|Upper respiratory infection
+DX000654|E000654|I10|Hypertension
+DX000655|E000655|J45.909|Asthma
+DX000656|E000656|M54.50|Low back pain
+DX000657|E000657|M54.50|Low back pain
+DX000658|E000658|I10|Hypertension
+DX000659|E000659|J45.909|Asthma
+DX000660|E000660|M54.50|Low back pain
+DX000661|E000661|J45.909|Asthma
+DX000662|E000662|J06.9|Upper respiratory infection
+DX000663|E000663|N39.0|Urinary tract infection
+DX000664|E000664|I10|Hypertension
+DX000665|E000665|M54.50|Low back pain
+DX000666|E000666|N39.0|Urinary tract infection
+DX000667|E000667|J45.909|Asthma
+DX000668|E000668|I10|Hypertension
+DX000669|E000669|J06.9|Upper respiratory infection
+DX000670|E000670|N39.0|Urinary tract infection
+DX000671|E000671|N39.0|Urinary tract infection
+DX000672|E000672|E11.9|Type 2 diabetes
+DX000673|E000673|E11.9|Type 2 diabetes
+DX000674|E000674|N39.0|Urinary tract infection
+DX000675|E000675|E11.9|Type 2 diabetes
+DX000676|E000676|I10|Hypertension
+DX000677|E000677|N39.0|Urinary tract infection
+DX000678|E000678|N39.0|Urinary tract infection
+DX000679|E000679|E11.9|Type 2 diabetes
+DX000680|E000680|E11.9|Type 2 diabetes
+DX000681|E000681|E11.9|Type 2 diabetes
+DX000682|E000682|I10|Hypertension
+DX000683|E000683|J45.909|Asthma
+DX000684|E000684|J06.9|Upper respiratory infection
+DX000685|E000685|J45.909|Asthma
+DX000686|E000686|I10|Hypertension
+DX000687|E000687|E11.9|Type 2 diabetes
+DX000688|E000688|E11.9|Type 2 diabetes
+DX000689|E000689|I10|Hypertension
+DX000690|E000690|I10|Hypertension
+DX000691|E000691|M54.50|Low back pain
+DX000692|E000692|E11.9|Type 2 diabetes
+DX000693|E000693|I10|Hypertension
+DX000694|E000694|J45.909|Asthma
+DX000695|E000695|J06.9|Upper respiratory infection
+DX000696|E000696|J45.909|Asthma
+DX000697|E000697|M54.50|Low back pain
+DX000698|E000698|M54.50|Low back pain
+DX000699|E000699|N39.0|Urinary tract infection
+DX000700|E000700|I10|Hypertension
+DX000701|E000701|N39.0|Urinary tract infection
+DX000702|E000702|M54.50|Low back pain
+DX000703|E000703|E11.9|Type 2 diabetes
+DX000704|E000704|I10|Hypertension
+DX000705|E000705|M54.50|Low back pain
+DX000706|E000706|J06.9|Upper respiratory infection
+DX000707|E000707|E11.9|Type 2 diabetes
+DX000708|E000708|M54.50|Low back pain
+DX000709|E000709|J45.909|Asthma
+DX000710|E000710|E11.9|Type 2 diabetes
+DX000711|E000711|J06.9|Upper respiratory infection
+DX000712|E000712|I10|Hypertension
+DX000713|E000713|N39.0|Urinary tract infection
+DX000714|E000714|I10|Hypertension
+DX000715|E000715|M54.50|Low back pain
+DX000716|E000716|M54.50|Low back pain
+DX000717|E000717|J06.9|Upper respiratory infection
+DX000718|E000718|M54.50|Low back pain
+DX000719|E000719|E11.9|Type 2 diabetes
+DX000720|E000720|J45.909|Asthma
+DX000721|E000721|J06.9|Upper respiratory infection
+DX000722|E000722|J45.909|Asthma
+DX000723|E000723|M54.50|Low back pain
+DX000724|E000724|I10|Hypertension
+DX000725|E000725|I10|Hypertension
+DX000726|E000726|N39.0|Urinary tract infection
+DX000727|E000727|J45.909|Asthma
+DX000728|E000728|E11.9|Type 2 diabetes
+DX000729|E000729|E11.9|Type 2 diabetes
+DX000730|E000730|J06.9|Upper respiratory infection
+DX000731|E000731|J45.909|Asthma
+DX000732|E000732|J45.909|Asthma
+DX000733|E000733|N39.0|Urinary tract infection
+DX000734|E000734|M54.50|Low back pain
+DX000735|E000735|E11.9|Type 2 diabetes
+DX000736|E000736|E11.9|Type 2 diabetes
+DX000737|E000737|J06.9|Upper respiratory infection
+DX000738|E000738|J06.9|Upper respiratory infection
+DX000739|E000739|I10|Hypertension
+DX000740|E000740|M54.50|Low back pain
+DX000741|E000741|J45.909|Asthma
+DX000742|E000742|E11.9|Type 2 diabetes
+DX000743|E000743|N39.0|Urinary tract infection
+DX000744|E000744|M54.50|Low back pain
+DX000745|E000745|J06.9|Upper respiratory infection
+DX000746|E000746|J45.909|Asthma
+DX000747|E000747|J06.9|Upper respiratory infection
+DX000748|E000748|I10|Hypertension
+DX000749|E000749|I10|Hypertension
+DX000750|E000750|J06.9|Upper respiratory infection
+DX000751|E000751|J06.9|Upper respiratory infection
+DX000752|E000752|N39.0|Urinary tract infection
+DX000753|E000753|J06.9|Upper respiratory infection
+DX000754|E000754|E11.9|Type 2 diabetes
+DX000755|E000755|M54.50|Low back pain
+DX000756|E000756|N39.0|Urinary tract infection
+DX000757|E000757|E11.9|Type 2 diabetes
+DX000758|E000758|I10|Hypertension
+DX000759|E000759|E11.9|Type 2 diabetes
+DX000760|E000760|N39.0|Urinary tract infection
+DX000761|E000761|N39.0|Urinary tract infection
+DX000762|E000762|J45.909|Asthma
+DX000763|E000763|I10|Hypertension
+DX000764|E000764|M54.50|Low back pain
+DX000765|E000765|M54.50|Low back pain
+DX000766|E000766|I10|Hypertension
+DX000767|E000767|M54.50|Low back pain
+DX000768|E000768|E11.9|Type 2 diabetes
+DX000769|E000769|M54.50|Low back pain
+DX000770|E000770|J06.9|Upper respiratory infection
+DX000771|E000771|J06.9|Upper respiratory infection
+DX000772|E000772|M54.50|Low back pain
+DX000773|E000773|J45.909|Asthma
+DX000774|E000774|E11.9|Type 2 diabetes
+DX000775|E000775|J45.909|Asthma
+DX000776|E000776|I10|Hypertension
+DX000777|E000777|M54.50|Low back pain
+DX000778|E000778|I10|Hypertension
+DX000779|E000779|J06.9|Upper respiratory infection
+DX000780|E000780|J06.9|Upper respiratory infection
+DX000781|E000781|I10|Hypertension
+DX000782|E000782|J06.9|Upper respiratory infection
+DX000783|E000783|N39.0|Urinary tract infection
+DX000784|E000784|M54.50|Low back pain
+DX000785|E000785|M54.50|Low back pain
+DX000786|E000786|J45.909|Asthma
+DX000787|E000787|M54.50|Low back pain
+DX000788|E000788|J45.909|Asthma
+DX000789|E000789|J45.909|Asthma
+DX000790|E000790|M54.50|Low back pain
+DX000791|E000791|J45.909|Asthma
+DX000792|E000792|J06.9|Upper respiratory infection
+DX000793|E000793|J06.9|Upper respiratory infection
+DX000794|E000794|M54.50|Low back pain
+DX000795|E000795|J06.9|Upper respiratory infection
+DX000796|E000796|E11.9|Type 2 diabetes
+DX000797|E000797|I10|Hypertension
+DX000798|E000798|M54.50|Low back pain
+DX000799|E000799|E11.9|Type 2 diabetes
+DX000800|E000800|M54.50|Low back pain
+DX000801|E000801|J45.909|Asthma
+DX000802|E000802|I10|Hypertension
+DX000803|E000803|N39.0|Urinary tract infection
+DX000804|E000804|I10|Hypertension
+DX000805|E000805|J06.9|Upper respiratory infection
+DX000806|E000806|N39.0|Urinary tract infection
+DX000807|E000807|E11.9|Type 2 diabetes
+DX000808|E000808|J06.9|Upper respiratory infection
+DX000809|E000809|J06.9|Upper respiratory infection
+DX000810|E000810|J45.909|Asthma
+DX000811|E000811|I10|Hypertension
+DX000812|E000812|J45.909|Asthma
+DX000813|E000813|I10|Hypertension
+DX000814|E000814|J45.909|Asthma
+DX000815|E000815|E11.9|Type 2 diabetes
+DX000816|E000816|E11.9|Type 2 diabetes
+DX000817|E000817|E11.9|Type 2 diabetes
+DX000818|E000818|J06.9|Upper respiratory infection
+DX000819|E000819|J06.9|Upper respiratory infection
+DX000820|E000820|J45.909|Asthma
+DX000821|E000821|M54.50|Low back pain
+DX000822|E000822|N39.0|Urinary tract infection
+DX000823|E000823|E11.9|Type 2 diabetes
+DX000824|E000824|J06.9|Upper respiratory infection
+DX000825|E000825|J45.909|Asthma
+DX000826|E000826|J06.9|Upper respiratory infection
+DX000827|E000827|M54.50|Low back pain
+DX000828|E000828|I10|Hypertension
+DX000829|E000829|I10|Hypertension
+DX000830|E000830|E11.9|Type 2 diabetes
+DX000831|E000831|J45.909|Asthma
+DX000832|E000832|J06.9|Upper respiratory infection
+DX000833|E000833|I10|Hypertension
+DX000834|E000834|N39.0|Urinary tract infection
+DX000835|E000835|J06.9|Upper respiratory infection
+DX000836|E000836|J06.9|Upper respiratory infection
+DX000837|E000837|J45.909|Asthma
+DX000838|E000838|N39.0|Urinary tract infection
+DX000839|E000839|J45.909|Asthma
+DX000840|E000840|E11.9|Type 2 diabetes
+DX000841|E000841|M54.50|Low back pain
+DX000842|E000842|E11.9|Type 2 diabetes
+DX000843|E000843|N39.0|Urinary tract infection
+DX000844|E000844|J45.909|Asthma
+DX000845|E000845|N39.0|Urinary tract infection
+DX000846|E000846|J45.909|Asthma
+DX000847|E000847|J45.909|Asthma
+DX000848|E000848|N39.0|Urinary tract infection
+DX000849|E000849|N39.0|Urinary tract infection
+DX000850|E000850|I10|Hypertension
+DX000851|E000851|J06.9|Upper respiratory infection
+DX000852|E000852|J06.9|Upper respiratory infection
+DX000853|E000853|J06.9|Upper respiratory infection
+DX000854|E000854|M54.50|Low back pain
+DX000855|E000855|M54.50|Low back pain
+DX000856|E000856|E11.9|Type 2 diabetes
+DX000857|E000857|I10|Hypertension
+DX000858|E000858|J06.9|Upper respiratory infection
+DX000859|E000859|J45.909|Asthma
+DX000860|E000860|E11.9|Type 2 diabetes
+DX000861|E000861|M54.50|Low back pain
+DX000862|E000862|E11.9|Type 2 diabetes
+DX000863|E000863|J06.9|Upper respiratory infection
+DX000864|E000864|N39.0|Urinary tract infection
+DX000865|E000865|I10|Hypertension
+DX000866|E000866|N39.0|Urinary tract infection
+DX000867|E000867|E11.9|Type 2 diabetes
+DX000868|E000868|I10|Hypertension
+DX000869|E000869|E11.9|Type 2 diabetes
+DX000870|E000870|M54.50|Low back pain
+DX000871|E000871|J06.9|Upper respiratory infection
+DX000872|E000872|N39.0|Urinary tract infection
+DX000873|E000873|M54.50|Low back pain
+DX000874|E000874|I10|Hypertension
+DX000875|E000875|M54.50|Low back pain
+DX000876|E000876|J45.909|Asthma
+DX000877|E000877|E11.9|Type 2 diabetes
+DX000878|E000878|J45.909|Asthma
+DX000879|E000879|E11.9|Type 2 diabetes
+DX000880|E000880|M54.50|Low back pain
+DX000881|E000881|I10|Hypertension
+DX000882|E000882|E11.9|Type 2 diabetes
+DX000883|E000883|M54.50|Low back pain
+DX000884|E000884|E11.9|Type 2 diabetes
+DX000885|E000885|E11.9|Type 2 diabetes
+DX000886|E000886|E11.9|Type 2 diabetes
+DX000887|E000887|N39.0|Urinary tract infection
+DX000888|E000888|J45.909|Asthma
+DX000889|E000889|J06.9|Upper respiratory infection
+DX000890|E000890|M54.50|Low back pain
+DX000891|E000891|J06.9|Upper respiratory infection
+DX000892|E000892|N39.0|Urinary tract infection
+DX000893|E000893|N39.0|Urinary tract infection
+DX000894|E000894|E11.9|Type 2 diabetes
+DX000895|E000895|N39.0|Urinary tract infection
+DX000896|E000896|I10|Hypertension
+DX000897|E000897|M54.50|Low back pain
+DX000898|E000898|I10|Hypertension
+DX000899|E000899|M54.50|Low back pain
+DX000900|E000900|N39.0|Urinary tract infection
+DX000901|E000901|J45.909|Asthma
+DX000902|E000902|J06.9|Upper respiratory infection
+DX000903|E000903|E11.9|Type 2 diabetes
+DX000904|E000904|N39.0|Urinary tract infection
+DX000905|E000905|E11.9|Type 2 diabetes
+DX000906|E000906|J45.909|Asthma
+DX000907|E000907|N39.0|Urinary tract infection
+DX000908|E000908|E11.9|Type 2 diabetes
+DX000909|E000909|N39.0|Urinary tract infection
+DX000910|E000910|J45.909|Asthma
+DX000911|E000911|J06.9|Upper respiratory infection
+DX000912|E000912|N39.0|Urinary tract infection
+DX000913|E000913|N39.0|Urinary tract infection
+DX000914|E000914|J45.909|Asthma
+DX000915|E000915|I10|Hypertension
+DX000916|E000916|J06.9|Upper respiratory infection
+DX000917|E000917|J06.9|Upper respiratory infection
+DX000918|E000918|N39.0|Urinary tract infection
+DX000919|E000919|N39.0|Urinary tract infection
+DX000920|E000920|M54.50|Low back pain
+DX000921|E000921|M54.50|Low back pain
+DX000922|E000922|J06.9|Upper respiratory infection
+DX000923|E000923|J06.9|Upper respiratory infection
+DX000924|E000924|E11.9|Type 2 diabetes
+DX000925|E000925|I10|Hypertension
+DX000926|E000926|N39.0|Urinary tract infection
+DX000927|E000927|M54.50|Low back pain
+DX000928|E000928|I10|Hypertension
+DX000929|E000929|E11.9|Type 2 diabetes
+DX000930|E000930|M54.50|Low back pain
+DX000931|E000931|J06.9|Upper respiratory infection
+DX000932|E000932|E11.9|Type 2 diabetes
+DX000933|E000933|I10|Hypertension
+DX000934|E000934|J06.9|Upper respiratory infection
+DX000935|E000935|N39.0|Urinary tract infection
+DX000936|E000936|J06.9|Upper respiratory infection
+DX000937|E000937|M54.50|Low back pain
+DX000938|E000938|J06.9|Upper respiratory infection
+DX000939|E000939|I10|Hypertension
+DX000940|E000940|M54.50|Low back pain
+DX000941|E000941|E11.9|Type 2 diabetes
+DX000942|E000942|J45.909|Asthma
+DX000943|E000943|J06.9|Upper respiratory infection
+DX000944|E000944|J45.909|Asthma
+DX000945|E000945|M54.50|Low back pain
+DX000946|E000946|E11.9|Type 2 diabetes
+DX000947|E000947|I10|Hypertension
+DX000948|E000948|J06.9|Upper respiratory infection
+DX000949|E000949|N39.0|Urinary tract infection
+DX000950|E000950|I10|Hypertension
+DX000951|E000951|J06.9|Upper respiratory infection
+DX000952|E000952|M54.50|Low back pain
+DX000953|E000953|J45.909|Asthma
+DX000954|E000954|J06.9|Upper respiratory infection
+DX000955|E000955|N39.0|Urinary tract infection
+DX000956|E000956|E11.9|Type 2 diabetes
+DX000957|E000957|I10|Hypertension
+DX000958|E000958|M54.50|Low back pain
+DX000959|E000959|J45.909|Asthma
+DX000960|E000960|M54.50|Low back pain
+DX000961|E000961|M54.50|Low back pain
+DX000962|E000962|M54.50|Low back pain
+DX000963|E000963|J06.9|Upper respiratory infection
+DX000964|E000964|J06.9|Upper respiratory infection
+DX000965|E000965|I10|Hypertension
+DX000966|E000966|E11.9|Type 2 diabetes
+DX000967|E000967|M54.50|Low back pain
+DX000968|E000968|N39.0|Urinary tract infection
+DX000969|E000969|J45.909|Asthma
+DX000970|E000970|I10|Hypertension
+DX000971|E000971|I10|Hypertension
+DX000972|E000972|I10|Hypertension
+DX000973|E000973|J06.9|Upper respiratory infection
+DX000974|E000974|J45.909|Asthma
+DX000975|E000975|I10|Hypertension
+DX000976|E000976|N39.0|Urinary tract infection
+DX000977|E000977|J45.909|Asthma
+DX000978|E000978|N39.0|Urinary tract infection
+DX000979|E000979|M54.50|Low back pain
+DX000980|E000980|E11.9|Type 2 diabetes
+DX000981|E000981|E11.9|Type 2 diabetes
+DX000982|E000982|J45.909|Asthma
+DX000983|E000983|I10|Hypertension
+DX000984|E000984|J45.909|Asthma
+DX000985|E000985|M54.50|Low back pain
+DX000986|E000986|M54.50|Low back pain
+DX000987|E000987|E11.9|Type 2 diabetes
+DX000988|E000988|J45.909|Asthma
+DX000989|E000989|J45.909|Asthma
+DX000990|E000990|J45.909|Asthma
+DX000991|E000991|J45.909|Asthma
+DX000992|E000992|N39.0|Urinary tract infection
+DX000993|E000993|I10|Hypertension
+DX000994|E000994|M54.50|Low back pain
+DX000995|E000995|M54.50|Low back pain
+DX000996|E000996|J45.909|Asthma
+DX000997|E000997|E11.9|Type 2 diabetes
+DX000998|E000998|N39.0|Urinary tract infection
+DX000999|E000999|J06.9|Upper respiratory infection
+DX001000|E001000|N39.0|Urinary tract infection
+DX001001|E001001|E11.9|Type 2 diabetes
+DX001002|E001002|J06.9|Upper respiratory infection
+DX001003|E001003|I10|Hypertension
+DX001004|E001004|J06.9|Upper respiratory infection
+DX001005|E001005|N39.0|Urinary tract infection
+DX001006|E001006|M54.50|Low back pain
+DX001007|E001007|J45.909|Asthma
+DX001008|E001008|M54.50|Low back pain
+DX001009|E001009|M54.50|Low back pain
+DX001010|E001010|M54.50|Low back pain
+DX001011|E001011|M54.50|Low back pain
+DX001012|E001012|E11.9|Type 2 diabetes
+DX001013|E001013|E11.9|Type 2 diabetes
+DX001014|E001014|J06.9|Upper respiratory infection
+DX001015|E001015|N39.0|Urinary tract infection
+DX001016|E001016|M54.50|Low back pain
+DX001017|E001017|M54.50|Low back pain
+DX001018|E001018|E11.9|Type 2 diabetes
+DX001019|E001019|E11.9|Type 2 diabetes
+DX001020|E001020|J45.909|Asthma
+DX001021|E001021|J45.909|Asthma
+DX001022|E001022|J45.909|Asthma
+DX001023|E001023|E11.9|Type 2 diabetes
+DX001024|E001024|J06.9|Upper respiratory infection
+DX001025|E001025|M54.50|Low back pain
+DX001026|E001026|E11.9|Type 2 diabetes
+DX001027|E001027|J06.9|Upper respiratory infection
+DX001028|E001028|I10|Hypertension
+DX001029|E001029|M54.50|Low back pain
+DX001030|E001030|E11.9|Type 2 diabetes
+DX001031|E001031|N39.0|Urinary tract infection
+DX001032|E001032|M54.50|Low back pain
+DX001033|E001033|J06.9|Upper respiratory infection
+DX001034|E001034|E11.9|Type 2 diabetes
+DX001035|E001035|E11.9|Type 2 diabetes
+DX001036|E001036|J06.9|Upper respiratory infection
+DX001037|E001037|N39.0|Urinary tract infection
+DX001038|E001038|J06.9|Upper respiratory infection
+DX001039|E001039|N39.0|Urinary tract infection
+DX001040|E001040|J06.9|Upper respiratory infection
+DX001041|E001041|I10|Hypertension
+DX001042|E001042|J45.909|Asthma
+DX001043|E001043|I10|Hypertension
+DX001044|E001044|I10|Hypertension
+DX001045|E001045|N39.0|Urinary tract infection
+DX001046|E001046|I10|Hypertension
+DX001047|E001047|J45.909|Asthma
+DX001048|E001048|M54.50|Low back pain
+DX001049|E001049|M54.50|Low back pain
+DX001050|E001050|M54.50|Low back pain
+DX001051|E001051|I10|Hypertension
+DX001052|E001052|J06.9|Upper respiratory infection
+DX001053|E001053|N39.0|Urinary tract infection
+DX001054|E001054|I10|Hypertension
+DX001055|E001055|N39.0|Urinary tract infection
+DX001056|E001056|I10|Hypertension
+DX001057|E001057|I10|Hypertension
+DX001058|E001058|I10|Hypertension
+DX001059|E001059|M54.50|Low back pain
+DX001060|E001060|M54.50|Low back pain
+DX001061|E001061|M54.50|Low back pain
+DX001062|E001062|I10|Hypertension
+DX001063|E001063|J45.909|Asthma
+DX001064|E001064|N39.0|Urinary tract infection
+DX001065|E001065|N39.0|Urinary tract infection
+DX001066|E001066|M54.50|Low back pain
+DX001067|E001067|M54.50|Low back pain
+DX001068|E001068|J45.909|Asthma
+DX001069|E001069|J06.9|Upper respiratory infection
+DX001070|E001070|I10|Hypertension
+DX001071|E001071|M54.50|Low back pain
+DX001072|E001072|N39.0|Urinary tract infection
+DX001073|E001073|I10|Hypertension
+DX001074|E001074|I10|Hypertension
+DX001075|E001075|M54.50|Low back pain
+DX001076|E001076|N39.0|Urinary tract infection
+DX001077|E001077|J06.9|Upper respiratory infection
+DX001078|E001078|M54.50|Low back pain
+DX001079|E001079|E11.9|Type 2 diabetes
+DX001080|E001080|J45.909|Asthma
+DX001081|E001081|E11.9|Type 2 diabetes
+DX001082|E001082|J45.909|Asthma
+DX001083|E001083|J06.9|Upper respiratory infection
+DX001084|E001084|I10|Hypertension
+DX001085|E001085|E11.9|Type 2 diabetes
+DX001086|E001086|N39.0|Urinary tract infection
+DX001087|E001087|J45.909|Asthma
+DX001088|E001088|J06.9|Upper respiratory infection
+DX001089|E001089|J06.9|Upper respiratory infection
+DX001090|E001090|E11.9|Type 2 diabetes
+DX001091|E001091|N39.0|Urinary tract infection
+DX001092|E001092|I10|Hypertension
+DX001093|E001093|N39.0|Urinary tract infection
+DX001094|E001094|J06.9|Upper respiratory infection
+DX001095|E001095|E11.9|Type 2 diabetes
+DX001096|E001096|N39.0|Urinary tract infection
+DX001097|E001097|E11.9|Type 2 diabetes
+DX001098|E001098|J06.9|Upper respiratory infection
+DX001099|E001099|M54.50|Low back pain
+DX001100|E001100|M54.50|Low back pain
+DX001101|E001101|M54.50|Low back pain
+DX001102|E001102|E11.9|Type 2 diabetes
+DX001103|E001103|I10|Hypertension
+DX001104|E001104|M54.50|Low back pain
+DX001105|E001105|E11.9|Type 2 diabetes
+DX001106|E001106|E11.9|Type 2 diabetes
+DX001107|E001107|E11.9|Type 2 diabetes
+DX001108|E001108|I10|Hypertension
+DX001109|E001109|E11.9|Type 2 diabetes
+DX001110|E001110|E11.9|Type 2 diabetes
+DX001111|E001111|I10|Hypertension
+DX001112|E001112|J45.909|Asthma
+DX001113|E001113|I10|Hypertension
+DX001114|E001114|N39.0|Urinary tract infection
+DX001115|E001115|M54.50|Low back pain
+DX001116|E001116|J06.9|Upper respiratory infection
+DX001117|E001117|N39.0|Urinary tract infection
+DX001118|E001118|I10|Hypertension
+DX001119|E001119|M54.50|Low back pain
+DX001120|E001120|M54.50|Low back pain
+DX001121|E001121|J45.909|Asthma
+DX001122|E001122|J45.909|Asthma
+DX001123|E001123|J06.9|Upper respiratory infection
+DX001124|E001124|N39.0|Urinary tract infection
+DX001125|E001125|E11.9|Type 2 diabetes
+DX001126|E001126|M54.50|Low back pain
+DX001127|E001127|I10|Hypertension
+DX001128|E001128|N39.0|Urinary tract infection
+DX001129|E001129|J06.9|Upper respiratory infection
+DX001130|E001130|J06.9|Upper respiratory infection
+DX001131|E001131|M54.50|Low back pain
+DX001132|E001132|E11.9|Type 2 diabetes
+DX001133|E001133|M54.50|Low back pain
+DX001134|E001134|I10|Hypertension
+DX001135|E001135|E11.9|Type 2 diabetes
+DX001136|E001136|J06.9|Upper respiratory infection
+DX001137|E001137|N39.0|Urinary tract infection
+DX001138|E001138|E11.9|Type 2 diabetes
+DX001139|E001139|I10|Hypertension
+DX001140|E001140|E11.9|Type 2 diabetes
+DX001141|E001141|J06.9|Upper respiratory infection
+DX001142|E001142|N39.0|Urinary tract infection
+DX001143|E001143|M54.50|Low back pain
+DX001144|E001144|J45.909|Asthma
+DX001145|E001145|I10|Hypertension
+DX001146|E001146|M54.50|Low back pain
+DX001147|E001147|J45.909|Asthma
+DX001148|E001148|M54.50|Low back pain
+DX001149|E001149|J06.9|Upper respiratory infection
+DX001150|E001150|E11.9|Type 2 diabetes
+DX001151|E001151|I10|Hypertension
+DX001152|E001152|E11.9|Type 2 diabetes
+DX001153|E001153|J06.9|Upper respiratory infection
+DX001154|E001154|M54.50|Low back pain
+DX001155|E001155|J06.9|Upper respiratory infection
+DX001156|E001156|I10|Hypertension
+DX001157|E001157|J45.909|Asthma
+DX001158|E001158|J06.9|Upper respiratory infection
+DX001159|E001159|E11.9|Type 2 diabetes
+DX001160|E001160|N39.0|Urinary tract infection
+DX001161|E001161|J45.909|Asthma
+DX001162|E001162|J45.909|Asthma
+DX001163|E001163|M54.50|Low back pain
+DX001164|E001164|J06.9|Upper respiratory infection
+DX001165|E001165|N39.0|Urinary tract infection
+DX001166|E001166|E11.9|Type 2 diabetes
+DX001167|E001167|M54.50|Low back pain
+DX001168|E001168|I10|Hypertension
+DX001169|E001169|J06.9|Upper respiratory infection
+DX001170|E001170|J45.909|Asthma
+DX001171|E001171|J45.909|Asthma
+DX001172|E001172|I10|Hypertension
+DX001173|E001173|I10|Hypertension
+DX001174|E001174|I10|Hypertension
+DX001175|E001175|J45.909|Asthma
+DX001176|E001176|I10|Hypertension
+DX001177|E001177|J06.9|Upper respiratory infection
+DX001178|E001178|J06.9|Upper respiratory infection
+DX001179|E001179|N39.0|Urinary tract infection
+DX001180|E001180|I10|Hypertension
+DX001181|E001181|J06.9|Upper respiratory infection
+DX001182|E001182|J06.9|Upper respiratory infection
+DX001183|E001183|N39.0|Urinary tract infection
+DX001184|E001184|E11.9|Type 2 diabetes
+DX001185|E001185|J45.909|Asthma
+DX001186|E001186|J06.9|Upper respiratory infection
+DX001187|E001187|N39.0|Urinary tract infection
+DX001188|E001188|I10|Hypertension
+DX001189|E001189|E11.9|Type 2 diabetes
+DX001190|E001190|M54.50|Low back pain
+DX001191|E001191|M54.50|Low back pain
+DX001192|E001192|E11.9|Type 2 diabetes
+DX001193|E001193|J45.909|Asthma
+DX001194|E001194|N39.0|Urinary tract infection
+DX001195|E001195|J45.909|Asthma
+DX001196|E001196|N39.0|Urinary tract infection
+DX001197|E001197|I10|Hypertension
+DX001198|E001198|I10|Hypertension
+DX001199|E001199|J06.9|Upper respiratory infection
+DX001200|E001200|J06.9|Upper respiratory infection
+DX001201|E001201|I10|Hypertension
+DX001202|E001202|N39.0|Urinary tract infection
+DX001203|E001203|J06.9|Upper respiratory infection
+DX001204|E001204|E11.9|Type 2 diabetes
+DX001205|E001205|N39.0|Urinary tract infection
+DX001206|E001206|M54.50|Low back pain
+DX001207|E001207|I10|Hypertension
+DX001208|E001208|E11.9|Type 2 diabetes
+DX001209|E001209|N39.0|Urinary tract infection
+DX001210|E001210|J45.909|Asthma
+DX001211|E001211|I10|Hypertension
+DX001212|E001212|M54.50|Low back pain
+DX001213|E001213|J06.9|Upper respiratory infection
+DX001214|E001214|J06.9|Upper respiratory infection
+DX001215|E001215|N39.0|Urinary tract infection
+DX001216|E001216|J45.909|Asthma
+DX001217|E001217|I10|Hypertension
+DX001218|E001218|J06.9|Upper respiratory infection
+DX001219|E001219|I10|Hypertension
+DX001220|E001220|J06.9|Upper respiratory infection
+DX001221|E001221|I10|Hypertension
+DX001222|E001222|N39.0|Urinary tract infection
+DX001223|E001223|M54.50|Low back pain
+DX001224|E001224|N39.0|Urinary tract infection
+DX001225|E001225|I10|Hypertension
+DX001226|E001226|J06.9|Upper respiratory infection
+DX001227|E001227|J06.9|Upper respiratory infection
+DX001228|E001228|E11.9|Type 2 diabetes
+DX001229|E001229|J06.9|Upper respiratory infection
+DX001230|E001230|J06.9|Upper respiratory infection
+DX001231|E001231|M54.50|Low back pain
+DX001232|E001232|E11.9|Type 2 diabetes
+DX001233|E001233|M54.50|Low back pain
+DX001234|E001234|E11.9|Type 2 diabetes
+DX001235|E001235|N39.0|Urinary tract infection
+DX001236|E001236|E11.9|Type 2 diabetes
+DX001237|E001237|N39.0|Urinary tract infection
+DX001238|E001238|M54.50|Low back pain
+DX001239|E001239|N39.0|Urinary tract infection
+DX001240|E001240|J06.9|Upper respiratory infection
+DX001241|E001241|J06.9|Upper respiratory infection
+DX001242|E001242|M54.50|Low back pain
+DX001243|E001243|M54.50|Low back pain
+DX001244|E001244|J06.9|Upper respiratory infection
+DX001245|E001245|J06.9|Upper respiratory infection
+DX001246|E001246|M54.50|Low back pain
+DX001247|E001247|M54.50|Low back pain
+DX001248|E001248|J06.9|Upper respiratory infection
+DX001249|E001249|M54.50|Low back pain
+DX001250|E001250|M54.50|Low back pain
+DX001251|E001251|J06.9|Upper respiratory infection
+DX001252|E001252|I10|Hypertension
+DX001253|E001253|I10|Hypertension
+DX001254|E001254|I10|Hypertension
+DX001255|E001255|M54.50|Low back pain
+DX001256|E001256|J45.909|Asthma
+DX001257|E001257|J45.909|Asthma
+DX001258|E001258|J06.9|Upper respiratory infection
+DX001259|E001259|J06.9|Upper respiratory infection
+DX001260|E001260|J06.9|Upper respiratory infection
+DX001261|E001261|E11.9|Type 2 diabetes
+DX001262|E001262|J06.9|Upper respiratory infection
+DX001263|E001263|I10|Hypertension
+DX001264|E001264|J06.9|Upper respiratory infection
+DX001265|E001265|I10|Hypertension
+DX001266|E001266|I10|Hypertension
+DX001267|E001267|J06.9|Upper respiratory infection
+DX001268|E001268|N39.0|Urinary tract infection
+DX001269|E001269|J45.909|Asthma
+DX001270|E001270|I10|Hypertension
+DX001271|E001271|M54.50|Low back pain
+DX001272|E001272|J06.9|Upper respiratory infection
+DX001273|E001273|J45.909|Asthma
+DX001274|E001274|N39.0|Urinary tract infection
+DX001275|E001275|M54.50|Low back pain
+DX001276|E001276|E11.9|Type 2 diabetes
+DX001277|E001277|I10|Hypertension
+DX001278|E001278|J06.9|Upper respiratory infection
+DX001279|E001279|N39.0|Urinary tract infection
+DX001280|E001280|E11.9|Type 2 diabetes
+DX001281|E001281|J06.9|Upper respiratory infection
+DX001282|E001282|N39.0|Urinary tract infection
+DX001283|E001283|M54.50|Low back pain
+DX001284|E001284|E11.9|Type 2 diabetes
+DX001285|E001285|I10|Hypertension
+DX001286|E001286|M54.50|Low back pain
+DX001287|E001287|M54.50|Low back pain
+DX001288|E001288|M54.50|Low back pain
+DX001289|E001289|J06.9|Upper respiratory infection
+DX001290|E001290|M54.50|Low back pain
+DX001291|E001291|E11.9|Type 2 diabetes
+DX001292|E001292|M54.50|Low back pain
+DX001293|E001293|J06.9|Upper respiratory infection
+DX001294|E001294|N39.0|Urinary tract infection
+DX001295|E001295|I10|Hypertension
+DX001296|E001296|N39.0|Urinary tract infection
+DX001297|E001297|J06.9|Upper respiratory infection
+DX001298|E001298|N39.0|Urinary tract infection
+DX001299|E001299|J06.9|Upper respiratory infection
+DX001300|E001300|N39.0|Urinary tract infection
+DX001301|E001301|M54.50|Low back pain
+DX001302|E001302|N39.0|Urinary tract infection
+DX001303|E001303|J45.909|Asthma
+DX001304|E001304|J45.909|Asthma
+DX001305|E001305|J06.9|Upper respiratory infection
+DX001306|E001306|J06.9|Upper respiratory infection
+DX001307|E001307|M54.50|Low back pain
+DX001308|E001308|J45.909|Asthma
+DX001309|E001309|J06.9|Upper respiratory infection
+DX001310|E001310|M54.50|Low back pain
+DX001311|E001311|J45.909|Asthma
+DX001312|E001312|I10|Hypertension
+DX001313|E001313|I10|Hypertension
+DX001314|E001314|J45.909|Asthma
+DX001315|E001315|J06.9|Upper respiratory infection
+DX001316|E001316|N39.0|Urinary tract infection
+DX001317|E001317|J06.9|Upper respiratory infection
+DX001318|E001318|J45.909|Asthma
+DX001319|E001319|M54.50|Low back pain
+DX001320|E001320|E11.9|Type 2 diabetes
+DX001321|E001321|N39.0|Urinary tract infection
+DX001322|E001322|E11.9|Type 2 diabetes
+DX001323|E001323|I10|Hypertension
+DX001324|E001324|E11.9|Type 2 diabetes
+DX001325|E001325|J45.909|Asthma
+DX001326|E001326|J45.909|Asthma
+DX001327|E001327|N39.0|Urinary tract infection
+DX001328|E001328|J06.9|Upper respiratory infection
+DX001329|E001329|E11.9|Type 2 diabetes
+DX001330|E001330|I10|Hypertension
+DX001331|E001331|N39.0|Urinary tract infection
+DX001332|E001332|E11.9|Type 2 diabetes
+DX001333|E001333|E11.9|Type 2 diabetes
+DX001334|E001334|M54.50|Low back pain
+DX001335|E001335|E11.9|Type 2 diabetes
+DX001336|E001336|E11.9|Type 2 diabetes
+DX001337|E001337|J45.909|Asthma
+DX001338|E001338|N39.0|Urinary tract infection
+DX001339|E001339|M54.50|Low back pain
+DX001340|E001340|J45.909|Asthma
+DX001341|E001341|J06.9|Upper respiratory infection
+DX001342|E001342|J06.9|Upper respiratory infection
+DX001343|E001343|J06.9|Upper respiratory infection
+DX001344|E001344|N39.0|Urinary tract infection
+DX001345|E001345|N39.0|Urinary tract infection
+DX001346|E001346|J45.909|Asthma
+DX001347|E001347|J45.909|Asthma
+DX001348|E001348|N39.0|Urinary tract infection
+DX001349|E001349|I10|Hypertension
+DX001350|E001350|M54.50|Low back pain
+DX001351|E001351|E11.9|Type 2 diabetes
+DX001352|E001352|N39.0|Urinary tract infection
+DX001353|E001353|N39.0|Urinary tract infection
+DX001354|E001354|E11.9|Type 2 diabetes
+DX001355|E001355|M54.50|Low back pain
+DX001356|E001356|J06.9|Upper respiratory infection
+DX001357|E001357|E11.9|Type 2 diabetes
+DX001358|E001358|I10|Hypertension
+DX001359|E001359|I10|Hypertension
+DX001360|E001360|J45.909|Asthma
+DX001361|E001361|E11.9|Type 2 diabetes
+DX001362|E001362|E11.9|Type 2 diabetes
+DX001363|E001363|J06.9|Upper respiratory infection
+DX001364|E001364|E11.9|Type 2 diabetes
+DX001365|E001365|J45.909|Asthma
+DX001366|E001366|M54.50|Low back pain
+DX001367|E001367|J45.909|Asthma
+DX001368|E001368|I10|Hypertension
+DX001369|E001369|J06.9|Upper respiratory infection
+DX001370|E001370|N39.0|Urinary tract infection
+DX001371|E001371|I10|Hypertension
+DX001372|E001372|M54.50|Low back pain
+DX001373|E001373|E11.9|Type 2 diabetes
+DX001374|E001374|E11.9|Type 2 diabetes
+DX001375|E001375|M54.50|Low back pain
+DX001376|E001376|M54.50|Low back pain
+DX001377|E001377|J06.9|Upper respiratory infection
+DX001378|E001378|J45.909|Asthma
+DX001379|E001379|N39.0|Urinary tract infection
+DX001380|E001380|J06.9|Upper respiratory infection
+DX001381|E001381|N39.0|Urinary tract infection
+DX001382|E001382|M54.50|Low back pain
+DX001383|E001383|E11.9|Type 2 diabetes
+DX001384|E001384|I10|Hypertension
+DX001385|E001385|I10|Hypertension
+DX001386|E001386|N39.0|Urinary tract infection
+DX001387|E001387|N39.0|Urinary tract infection
+DX001388|E001388|J06.9|Upper respiratory infection
+DX001389|E001389|E11.9|Type 2 diabetes
+DX001390|E001390|J45.909|Asthma
+DX001391|E001391|M54.50|Low back pain
+DX001392|E001392|M54.50|Low back pain
+DX001393|E001393|N39.0|Urinary tract infection
+DX001394|E001394|I10|Hypertension
+DX001395|E001395|J45.909|Asthma
+DX001396|E001396|J06.9|Upper respiratory infection
+DX001397|E001397|N39.0|Urinary tract infection
+DX001398|E001398|J06.9|Upper respiratory infection
+DX001399|E001399|I10|Hypertension
+DX001400|E001400|J06.9|Upper respiratory infection
+DX001401|E001401|M54.50|Low back pain
+DX001402|E001402|J06.9|Upper respiratory infection
+DX001403|E001403|J06.9|Upper respiratory infection
+DX001404|E001404|I10|Hypertension
+DX001405|E001405|N39.0|Urinary tract infection
+DX001406|E001406|I10|Hypertension
+DX001407|E001407|M54.50|Low back pain
+DX001408|E001408|J06.9|Upper respiratory infection
+DX001409|E001409|I10|Hypertension
+DX001410|E001410|M54.50|Low back pain
+DX001411|E001411|J06.9|Upper respiratory infection
+DX001412|E001412|N39.0|Urinary tract infection
+DX001413|E001413|M54.50|Low back pain
+DX001414|E001414|J06.9|Upper respiratory infection
+DX001415|E001415|J45.909|Asthma
+DX001416|E001416|J06.9|Upper respiratory infection
+DX001417|E001417|J45.909|Asthma
+DX001418|E001418|J45.909|Asthma
+DX001419|E001419|J45.909|Asthma
+DX001420|E001420|M54.50|Low back pain
+DX001421|E001421|M54.50|Low back pain
+DX001422|E001422|E11.9|Type 2 diabetes
+DX001423|E001423|E11.9|Type 2 diabetes
+DX001424|E001424|J06.9|Upper respiratory infection
+DX001425|E001425|J06.9|Upper respiratory infection
+DX001426|E001426|J45.909|Asthma
+DX001427|E001427|M54.50|Low back pain
+DX001428|E001428|M54.50|Low back pain
+DX001429|E001429|J45.909|Asthma
+DX001430|E001430|E11.9|Type 2 diabetes
+DX001431|E001431|J45.909|Asthma
+DX001432|E001432|E11.9|Type 2 diabetes
+DX001433|E001433|M54.50|Low back pain
+DX001434|E001434|M54.50|Low back pain
+DX001435|E001435|M54.50|Low back pain
+DX001436|E001436|J06.9|Upper respiratory infection
+DX001437|E001437|N39.0|Urinary tract infection
+DX001438|E001438|I10|Hypertension
+DX001439|E001439|I10|Hypertension
+DX001440|E001440|J06.9|Upper respiratory infection
+DX001441|E001441|M54.50|Low back pain
+DX001442|E001442|I10|Hypertension
+DX001443|E001443|E11.9|Type 2 diabetes
+DX001444|E001444|N39.0|Urinary tract infection
+DX001445|E001445|J06.9|Upper respiratory infection
+DX001446|E001446|E11.9|Type 2 diabetes
+DX001447|E001447|I10|Hypertension
+DX001448|E001448|J06.9|Upper respiratory infection
+DX001449|E001449|J06.9|Upper respiratory infection
+DX001450|E001450|I10|Hypertension
+DX001451|E001451|J06.9|Upper respiratory infection
+DX001452|E001452|N39.0|Urinary tract infection
+DX001453|E001453|J45.909|Asthma
+DX001454|E001454|M54.50|Low back pain
+DX001455|E001455|J45.909|Asthma
+DX001456|E001456|J06.9|Upper respiratory infection
+DX001457|E001457|J06.9|Upper respiratory infection
+DX001458|E001458|E11.9|Type 2 diabetes
+DX001459|E001459|J45.909|Asthma
+DX001460|E001460|I10|Hypertension
+DX001461|E001461|E11.9|Type 2 diabetes
+DX001462|E001462|M54.50|Low back pain
+DX001463|E001463|E11.9|Type 2 diabetes
+DX001464|E001464|J06.9|Upper respiratory infection
+DX001465|E001465|J06.9|Upper respiratory infection
+DX001466|E001466|J06.9|Upper respiratory infection
+DX001467|E001467|J06.9|Upper respiratory infection
+DX001468|E001468|I10|Hypertension
+DX001469|E001469|E11.9|Type 2 diabetes
+DX001470|E001470|N39.0|Urinary tract infection
+DX001471|E001471|E11.9|Type 2 diabetes
+DX001472|E001472|N39.0|Urinary tract infection
+DX001473|E001473|M54.50|Low back pain
+DX001474|E001474|I10|Hypertension
+DX001475|E001475|N39.0|Urinary tract infection
+DX001476|E001476|N39.0|Urinary tract infection
+DX001477|E001477|E11.9|Type 2 diabetes
+DX001478|E001478|E11.9|Type 2 diabetes
+DX001479|E001479|I10|Hypertension
+DX001480|E001480|J45.909|Asthma
+DX001481|E001481|E11.9|Type 2 diabetes
+DX001482|E001482|J06.9|Upper respiratory infection
+DX001483|E001483|E11.9|Type 2 diabetes
+DX001484|E001484|J45.909|Asthma
+DX001485|E001485|J45.909|Asthma
+DX001486|E001486|J45.909|Asthma
+DX001487|E001487|I10|Hypertension
+DX001488|E001488|J45.909|Asthma
+DX001489|E001489|J45.909|Asthma
+DX001490|E001490|E11.9|Type 2 diabetes
+DX001491|E001491|N39.0|Urinary tract infection
+DX001492|E001492|N39.0|Urinary tract infection
+DX001493|E001493|M54.50|Low back pain
+DX001494|E001494|I10|Hypertension
+DX001495|E001495|J45.909|Asthma
+DX001496|E001496|E11.9|Type 2 diabetes
+DX001497|E001497|I10|Hypertension
+DX001498|E001498|J45.909|Asthma
+DX001499|E001499|M54.50|Low back pain
+DX001500|E001500|N39.0|Urinary tract infection
+DX001501|E001501|J45.909|Asthma
+DX001502|E001502|M54.50|Low back pain
+DX001503|E001503|I10|Hypertension
+DX001504|E001504|J06.9|Upper respiratory infection
+DX001505|E001505|J45.909|Asthma
+DX001506|E001506|I10|Hypertension
+DX001507|E001507|M54.50|Low back pain
+DX001508|E001508|J06.9|Upper respiratory infection
+DX001509|E001509|E11.9|Type 2 diabetes
+DX001510|E001510|M54.50|Low back pain
+DX001511|E001511|M54.50|Low back pain
+DX001512|E001512|M54.50|Low back pain
+DX001513|E001513|M54.50|Low back pain
+DX001514|E001514|J06.9|Upper respiratory infection
+DX001515|E001515|I10|Hypertension
+DX001516|E001516|N39.0|Urinary tract infection
+DX001517|E001517|J06.9|Upper respiratory infection
+DX001518|E001518|M54.50|Low back pain
+DX001519|E001519|E11.9|Type 2 diabetes
+DX001520|E001520|E11.9|Type 2 diabetes
+DX001521|E001521|E11.9|Type 2 diabetes
+DX001522|E001522|N39.0|Urinary tract infection
+DX001523|E001523|N39.0|Urinary tract infection
+DX001524|E001524|M54.50|Low back pain
+DX001525|E001525|M54.50|Low back pain
+DX001526|E001526|J06.9|Upper respiratory infection
+DX001527|E001527|N39.0|Urinary tract infection
+DX001528|E001528|M54.50|Low back pain
+DX001529|E001529|J45.909|Asthma
+DX001530|E001530|N39.0|Urinary tract infection
+DX001531|E001531|J45.909|Asthma
+DX001532|E001532|E11.9|Type 2 diabetes
+DX001533|E001533|E11.9|Type 2 diabetes
+DX001534|E001534|E11.9|Type 2 diabetes
+DX001535|E001535|J06.9|Upper respiratory infection
+DX001536|E001536|N39.0|Urinary tract infection
+DX001537|E001537|E11.9|Type 2 diabetes
+DX001538|E001538|J45.909|Asthma
+DX001539|E001539|N39.0|Urinary tract infection
+DX001540|E001540|N39.0|Urinary tract infection
+DX001541|E001541|N39.0|Urinary tract infection
+DX001542|E001542|M54.50|Low back pain
+DX001543|E001543|J45.909|Asthma
+DX001544|E001544|J45.909|Asthma
+DX001545|E001545|M54.50|Low back pain
+DX001546|E001546|N39.0|Urinary tract infection
+DX001547|E001547|E11.9|Type 2 diabetes
+DX001548|E001548|N39.0|Urinary tract infection
+DX001549|E001549|N39.0|Urinary tract infection
+DX001550|E001550|N39.0|Urinary tract infection
+DX001551|E001551|N39.0|Urinary tract infection
+DX001552|E001552|N39.0|Urinary tract infection
+DX001553|E001553|M54.50|Low back pain
+DX001554|E001554|I10|Hypertension
+DX001555|E001555|J06.9|Upper respiratory infection
+DX001556|E001556|E11.9|Type 2 diabetes
+DX001557|E001557|E11.9|Type 2 diabetes
+DX001558|E001558|N39.0|Urinary tract infection
+DX001559|E001559|J45.909|Asthma
+DX001560|E001560|M54.50|Low back pain
+DX001561|E001561|E11.9|Type 2 diabetes
+DX001562|E001562|E11.9|Type 2 diabetes
+DX001563|E001563|I10|Hypertension
+DX001564|E001564|I10|Hypertension
+DX001565|E001565|J06.9|Upper respiratory infection
+DX001566|E001566|E11.9|Type 2 diabetes
+DX001567|E001567|N39.0|Urinary tract infection
+DX001568|E001568|N39.0|Urinary tract infection
+DX001569|E001569|E11.9|Type 2 diabetes
+DX001570|E001570|J06.9|Upper respiratory infection
+DX001571|E001571|J45.909|Asthma
+DX001572|E001572|N39.0|Urinary tract infection
+DX001573|E001573|E11.9|Type 2 diabetes
+DX001574|E001574|J06.9|Upper respiratory infection
+DX001575|E001575|N39.0|Urinary tract infection
+DX001576|E001576|M54.50|Low back pain
+DX001577|E001577|M54.50|Low back pain
+DX001578|E001578|E11.9|Type 2 diabetes
+DX001579|E001579|I10|Hypertension
+DX001580|E001580|E11.9|Type 2 diabetes
+DX001581|E001581|M54.50|Low back pain
+DX001582|E001582|J06.9|Upper respiratory infection
+DX001583|E001583|J06.9|Upper respiratory infection
+DX001584|E001584|I10|Hypertension
+DX001585|E001585|I10|Hypertension
+DX001586|E001586|M54.50|Low back pain
+DX001587|E001587|J45.909|Asthma
+DX001588|E001588|E11.9|Type 2 diabetes
+DX001589|E001589|M54.50|Low back pain
+DX001590|E001590|N39.0|Urinary tract infection
+DX001591|E001591|M54.50|Low back pain
+DX001592|E001592|J06.9|Upper respiratory infection
+DX001593|E001593|J45.909|Asthma
+DX001594|E001594|J06.9|Upper respiratory infection
+DX001595|E001595|J45.909|Asthma
+DX001596|E001596|M54.50|Low back pain
+DX001597|E001597|J45.909|Asthma
+DX001598|E001598|N39.0|Urinary tract infection
+DX001599|E001599|J45.909|Asthma
+DX001600|E001600|I10|Hypertension
+DX001601|E001601|E11.9|Type 2 diabetes
+DX001602|E001602|M54.50|Low back pain
+DX001603|E001603|M54.50|Low back pain
+DX001604|E001604|N39.0|Urinary tract infection
+DX001605|E001605|J06.9|Upper respiratory infection
+DX001606|E001606|E11.9|Type 2 diabetes
+DX001607|E001607|N39.0|Urinary tract infection
+DX001608|E001608|N39.0|Urinary tract infection
+DX001609|E001609|N39.0|Urinary tract infection
+DX001610|E001610|I10|Hypertension
+DX001611|E001611|J06.9|Upper respiratory infection
+DX001612|E001612|J06.9|Upper respiratory infection
+DX001613|E001613|E11.9|Type 2 diabetes
+DX001614|E001614|N39.0|Urinary tract infection
+DX001615|E001615|M54.50|Low back pain
+DX001616|E001616|E11.9|Type 2 diabetes
+DX001617|E001617|J45.909|Asthma
+DX001618|E001618|N39.0|Urinary tract infection
+DX001619|E001619|N39.0|Urinary tract infection
+DX001620|E001620|N39.0|Urinary tract infection
+DX001621|E001621|M54.50|Low back pain
+DX001622|E001622|I10|Hypertension
+DX001623|E001623|J06.9|Upper respiratory infection
+DX001624|E001624|I10|Hypertension
+DX001625|E001625|N39.0|Urinary tract infection
+DX001626|E001626|M54.50|Low back pain
+DX001627|E001627|J06.9|Upper respiratory infection
+DX001628|E001628|E11.9|Type 2 diabetes
+DX001629|E001629|I10|Hypertension
+DX001630|E001630|J45.909|Asthma
+DX001631|E001631|J45.909|Asthma
+DX001632|E001632|J06.9|Upper respiratory infection
+DX001633|E001633|J06.9|Upper respiratory infection
+DX001634|E001634|E11.9|Type 2 diabetes
+DX001635|E001635|J45.909|Asthma
+DX001636|E001636|I10|Hypertension
+DX001637|E001637|J45.909|Asthma
+DX001638|E001638|J45.909|Asthma
+DX001639|E001639|E11.9|Type 2 diabetes
+DX001640|E001640|I10|Hypertension
+DX001641|E001641|E11.9|Type 2 diabetes
+DX001642|E001642|E11.9|Type 2 diabetes
+DX001643|E001643|J45.909|Asthma
+DX001644|E001644|I10|Hypertension
+DX001645|E001645|J45.909|Asthma
+DX001646|E001646|M54.50|Low back pain
+DX001647|E001647|M54.50|Low back pain
+DX001648|E001648|I10|Hypertension
+DX001649|E001649|N39.0|Urinary tract infection
+DX001650|E001650|J06.9|Upper respiratory infection
+DX001651|E001651|J06.9|Upper respiratory infection
+DX001652|E001652|M54.50|Low back pain
+DX001653|E001653|E11.9|Type 2 diabetes
+DX001654|E001654|I10|Hypertension
+DX001655|E001655|E11.9|Type 2 diabetes
+DX001656|E001656|M54.50|Low back pain
+DX001657|E001657|M54.50|Low back pain
+DX001658|E001658|M54.50|Low back pain
+DX001659|E001659|E11.9|Type 2 diabetes
+DX001660|E001660|J45.909|Asthma
+DX001661|E001661|M54.50|Low back pain
+DX001662|E001662|N39.0|Urinary tract infection
+DX001663|E001663|M54.50|Low back pain
+DX001664|E001664|J45.909|Asthma
+DX001665|E001665|N39.0|Urinary tract infection
+DX001666|E001666|E11.9|Type 2 diabetes
+DX001667|E001667|M54.50|Low back pain
+DX001668|E001668|N39.0|Urinary tract infection
+DX001669|E001669|M54.50|Low back pain
+DX001670|E001670|J06.9|Upper respiratory infection
+DX001671|E001671|M54.50|Low back pain
+DX001672|E001672|M54.50|Low back pain
+DX001673|E001673|N39.0|Urinary tract infection
+DX001674|E001674|M54.50|Low back pain
+DX001675|E001675|J45.909|Asthma
+DX001676|E001676|N39.0|Urinary tract infection
+DX001677|E001677|M54.50|Low back pain
+DX001678|E001678|I10|Hypertension
+DX001679|E001679|I10|Hypertension
+DX001680|E001680|J45.909|Asthma
+DX001681|E001681|M54.50|Low back pain
+DX001682|E001682|N39.0|Urinary tract infection
+DX001683|E001683|M54.50|Low back pain
+DX001684|E001684|M54.50|Low back pain
+DX001685|E001685|M54.50|Low back pain
+DX001686|E001686|J45.909|Asthma
+DX001687|E001687|M54.50|Low back pain
+DX001688|E001688|E11.9|Type 2 diabetes
+DX001689|E001689|N39.0|Urinary tract infection
+DX001690|E001690|E11.9|Type 2 diabetes
+DX001691|E001691|E11.9|Type 2 diabetes
+DX001692|E001692|J45.909|Asthma
+DX001693|E001693|J45.909|Asthma
+DX001694|E001694|I10|Hypertension
+DX001695|E001695|M54.50|Low back pain
+DX001696|E001696|J06.9|Upper respiratory infection
+DX001697|E001697|J06.9|Upper respiratory infection
+DX001698|E001698|I10|Hypertension
+DX001699|E001699|N39.0|Urinary tract infection
+DX001700|E001700|E11.9|Type 2 diabetes
+DX001701|E001701|J45.909|Asthma
+DX001702|E001702|M54.50|Low back pain
+DX001703|E001703|M54.50|Low back pain
+DX001704|E001704|I10|Hypertension
+DX001705|E001705|M54.50|Low back pain
+DX001706|E001706|J06.9|Upper respiratory infection
+DX001707|E001707|I10|Hypertension
+DX001708|E001708|J06.9|Upper respiratory infection
+DX001709|E001709|N39.0|Urinary tract infection
+DX001710|E001710|M54.50|Low back pain
+DX001711|E001711|N39.0|Urinary tract infection
+DX001712|E001712|J45.909|Asthma
+DX001713|E001713|I10|Hypertension
+DX001714|E001714|J06.9|Upper respiratory infection
+DX001715|E001715|I10|Hypertension
+DX001716|E001716|E11.9|Type 2 diabetes
+DX001717|E001717|N39.0|Urinary tract infection
+DX001718|E001718|N39.0|Urinary tract infection
+DX001719|E001719|J06.9|Upper respiratory infection
+DX001720|E001720|N39.0|Urinary tract infection
+DX001721|E001721|I10|Hypertension
+DX001722|E001722|J45.909|Asthma
+DX001723|E001723|J06.9|Upper respiratory infection
+DX001724|E001724|J06.9|Upper respiratory infection
+DX001725|E001725|I10|Hypertension
+DX001726|E001726|I10|Hypertension
+DX001727|E001727|E11.9|Type 2 diabetes
+DX001728|E001728|E11.9|Type 2 diabetes
+DX001729|E001729|N39.0|Urinary tract infection
+DX001730|E001730|J45.909|Asthma
+DX001731|E001731|M54.50|Low back pain
+DX001732|E001732|I10|Hypertension
+DX001733|E001733|M54.50|Low back pain
+DX001734|E001734|J45.909|Asthma
+DX001735|E001735|M54.50|Low back pain
+DX001736|E001736|J06.9|Upper respiratory infection
+DX001737|E001737|J06.9|Upper respiratory infection
+DX001738|E001738|E11.9|Type 2 diabetes
+DX001739|E001739|I10|Hypertension
+DX001740|E001740|M54.50|Low back pain
+DX001741|E001741|E11.9|Type 2 diabetes
+DX001742|E001742|J45.909|Asthma
+DX001743|E001743|E11.9|Type 2 diabetes
+DX001744|E001744|E11.9|Type 2 diabetes
+DX001745|E001745|M54.50|Low back pain
+DX001746|E001746|J45.909|Asthma
+DX001747|E001747|J06.9|Upper respiratory infection
+DX001748|E001748|E11.9|Type 2 diabetes
+DX001749|E001749|J45.909|Asthma
+DX001750|E001750|J06.9|Upper respiratory infection
+DX001751|E001751|J45.909|Asthma
+DX001752|E001752|E11.9|Type 2 diabetes
+DX001753|E001753|M54.50|Low back pain
+DX001754|E001754|I10|Hypertension
+DX001755|E001755|E11.9|Type 2 diabetes
+DX001756|E001756|E11.9|Type 2 diabetes
+DX001757|E001757|N39.0|Urinary tract infection
+DX001758|E001758|E11.9|Type 2 diabetes
+DX001759|E001759|N39.0|Urinary tract infection
+DX001760|E001760|N39.0|Urinary tract infection
+DX001761|E001761|I10|Hypertension
+DX001762|E001762|N39.0|Urinary tract infection
+DX001763|E001763|J06.9|Upper respiratory infection
+DX001764|E001764|J06.9|Upper respiratory infection
+DX001765|E001765|J06.9|Upper respiratory infection
+DX001766|E001766|J45.909|Asthma
+DX001767|E001767|M54.50|Low back pain
+DX001768|E001768|M54.50|Low back pain
+DX001769|E001769|I10|Hypertension
+DX001770|E001770|J06.9|Upper respiratory infection
+DX001771|E001771|J06.9|Upper respiratory infection
+DX001772|E001772|M54.50|Low back pain
+DX001773|E001773|I10|Hypertension
+DX001774|E001774|J45.909|Asthma
+DX001775|E001775|I10|Hypertension
+DX001776|E001776|J06.9|Upper respiratory infection
+DX001777|E001777|J45.909|Asthma
+DX001778|E001778|J45.909|Asthma
+DX001779|E001779|J45.909|Asthma
+DX001780|E001780|J06.9|Upper respiratory infection
+DX001781|E001781|J06.9|Upper respiratory infection
+DX001782|E001782|J45.909|Asthma
+DX001783|E001783|I10|Hypertension
+DX001784|E001784|N39.0|Urinary tract infection
+DX001785|E001785|E11.9|Type 2 diabetes
+DX001786|E001786|E11.9|Type 2 diabetes
+DX001787|E001787|N39.0|Urinary tract infection
+DX001788|E001788|I10|Hypertension
+DX001789|E001789|I10|Hypertension
+DX001790|E001790|J06.9|Upper respiratory infection
+DX001791|E001791|E11.9|Type 2 diabetes
+DX001792|E001792|I10|Hypertension
+DX001793|E001793|M54.50|Low back pain
+DX001794|E001794|J06.9|Upper respiratory infection
+DX001795|E001795|M54.50|Low back pain
+DX001796|E001796|J06.9|Upper respiratory infection
+DX001797|E001797|J45.909|Asthma
+DX001798|E001798|I10|Hypertension
+DX001799|E001799|J06.9|Upper respiratory infection
+DX001800|E001800|N39.0|Urinary tract infection
+DX001801|E001801|E11.9|Type 2 diabetes
+DX001802|E001802|J06.9|Upper respiratory infection
+DX001803|E001803|I10|Hypertension
+DX001804|E001804|N39.0|Urinary tract infection
+DX001805|E001805|J06.9|Upper respiratory infection
+DX001806|E001806|E11.9|Type 2 diabetes
+DX001807|E001807|I10|Hypertension
+DX001808|E001808|N39.0|Urinary tract infection
+DX001809|E001809|N39.0|Urinary tract infection
+DX001810|E001810|J45.909|Asthma
+DX001811|E001811|I10|Hypertension
+DX001812|E001812|E11.9|Type 2 diabetes
+DX001813|E001813|M54.50|Low back pain
+DX001814|E001814|E11.9|Type 2 diabetes
+DX001815|E001815|E11.9|Type 2 diabetes
+DX001816|E001816|I10|Hypertension
+DX001817|E001817|E11.9|Type 2 diabetes
+DX001818|E001818|M54.50|Low back pain
+DX001819|E001819|N39.0|Urinary tract infection
+DX001820|E001820|I10|Hypertension
+DX001821|E001821|E11.9|Type 2 diabetes
+DX001822|E001822|N39.0|Urinary tract infection
+DX001823|E001823|I10|Hypertension
+DX001824|E001824|E11.9|Type 2 diabetes
+DX001825|E001825|J45.909|Asthma
+DX001826|E001826|J45.909|Asthma
+DX001827|E001827|J06.9|Upper respiratory infection
+DX001828|E001828|I10|Hypertension
+DX001829|E001829|J06.9|Upper respiratory infection
+DX001830|E001830|N39.0|Urinary tract infection
+DX001831|E001831|J45.909|Asthma
+DX001832|E001832|J45.909|Asthma
+DX001833|E001833|M54.50|Low back pain
+DX001834|E001834|J45.909|Asthma
+DX001835|E001835|J45.909|Asthma
+DX001836|E001836|J06.9|Upper respiratory infection
+DX001837|E001837|M54.50|Low back pain
+DX001838|E001838|N39.0|Urinary tract infection
+DX001839|E001839|E11.9|Type 2 diabetes
+DX001840|E001840|J06.9|Upper respiratory infection
+DX001841|E001841|J45.909|Asthma
+DX001842|E001842|J45.909|Asthma
+DX001843|E001843|N39.0|Urinary tract infection
+DX001844|E001844|I10|Hypertension
+DX001845|E001845|M54.50|Low back pain
+DX001846|E001846|I10|Hypertension
+DX001847|E001847|M54.50|Low back pain
+DX001848|E001848|J06.9|Upper respiratory infection
+DX001849|E001849|E11.9|Type 2 diabetes
+DX001850|E001850|J45.909|Asthma
+DX001851|E001851|M54.50|Low back pain
+DX001852|E001852|J45.909|Asthma
+DX001853|E001853|J45.909|Asthma
+DX001854|E001854|J06.9|Upper respiratory infection
+DX001855|E001855|J45.909|Asthma
+DX001856|E001856|I10|Hypertension
+DX001857|E001857|M54.50|Low back pain
+DX001858|E001858|E11.9|Type 2 diabetes
+DX001859|E001859|N39.0|Urinary tract infection
+DX001860|E001860|I10|Hypertension
+DX001861|E001861|E11.9|Type 2 diabetes
+DX001862|E001862|J45.909|Asthma
+DX001863|E001863|E11.9|Type 2 diabetes
+DX001864|E001864|J06.9|Upper respiratory infection
+DX001865|E001865|E11.9|Type 2 diabetes
+DX001866|E001866|M54.50|Low back pain
+DX001867|E001867|E11.9|Type 2 diabetes
+DX001868|E001868|J06.9|Upper respiratory infection
+DX001869|E001869|J45.909|Asthma
+DX001870|E001870|J06.9|Upper respiratory infection
+DX001871|E001871|N39.0|Urinary tract infection
+DX001872|E001872|N39.0|Urinary tract infection
+DX001873|E001873|E11.9|Type 2 diabetes
+DX001874|E001874|E11.9|Type 2 diabetes
+DX001875|E001875|N39.0|Urinary tract infection
+DX001876|E001876|J06.9|Upper respiratory infection
+DX001877|E001877|J06.9|Upper respiratory infection
+DX001878|E001878|N39.0|Urinary tract infection
+DX001879|E001879|E11.9|Type 2 diabetes
+DX001880|E001880|J45.909|Asthma
+DX001881|E001881|J45.909|Asthma
+DX001882|E001882|N39.0|Urinary tract infection
+DX001883|E001883|J45.909|Asthma
+DX001884|E001884|E11.9|Type 2 diabetes
+DX001885|E001885|M54.50|Low back pain
+DX001886|E001886|J45.909|Asthma
+DX001887|E001887|E11.9|Type 2 diabetes
+DX001888|E001888|M54.50|Low back pain
+DX001889|E001889|I10|Hypertension
+DX001890|E001890|M54.50|Low back pain
+DX001891|E001891|J06.9|Upper respiratory infection
+DX001892|E001892|M54.50|Low back pain
+DX001893|E001893|E11.9|Type 2 diabetes
+DX001894|E001894|E11.9|Type 2 diabetes
+DX001895|E001895|E11.9|Type 2 diabetes
+DX001896|E001896|M54.50|Low back pain
+DX001897|E001897|J45.909|Asthma
+DX001898|E001898|J45.909|Asthma
+DX001899|E001899|N39.0|Urinary tract infection
+DX001900|E001900|M54.50|Low back pain
+DX001901|E001901|M54.50|Low back pain
+DX001902|E001902|I10|Hypertension
+DX001903|E001903|I10|Hypertension
+DX001904|E001904|N39.0|Urinary tract infection
+DX001905|E001905|J06.9|Upper respiratory infection
+DX001906|E001906|J06.9|Upper respiratory infection
+DX001907|E001907|N39.0|Urinary tract infection
+DX001908|E001908|E11.9|Type 2 diabetes
+DX001909|E001909|J06.9|Upper respiratory infection
+DX001910|E001910|J06.9|Upper respiratory infection
+DX001911|E001911|M54.50|Low back pain
+DX001912|E001912|M54.50|Low back pain
+DX001913|E001913|E11.9|Type 2 diabetes
+DX001914|E001914|J06.9|Upper respiratory infection
+DX001915|E001915|E11.9|Type 2 diabetes
+DX001916|E001916|I10|Hypertension
+DX001917|E001917|I10|Hypertension
+DX001918|E001918|N39.0|Urinary tract infection
+DX001919|E001919|N39.0|Urinary tract infection
+DX001920|E001920|J06.9|Upper respiratory infection
+DX001921|E001921|M54.50|Low back pain
+DX001922|E001922|E11.9|Type 2 diabetes
+DX001923|E001923|J45.909|Asthma
+DX001924|E001924|J45.909|Asthma
+DX001925|E001925|J45.909|Asthma
+DX001926|E001926|J06.9|Upper respiratory infection
+DX001927|E001927|J06.9|Upper respiratory infection
+DX001928|E001928|N39.0|Urinary tract infection
+DX001929|E001929|J06.9|Upper respiratory infection
+DX001930|E001930|J06.9|Upper respiratory infection
+DX001931|E001931|J06.9|Upper respiratory infection
+DX001932|E001932|I10|Hypertension
+DX001933|E001933|N39.0|Urinary tract infection
+DX001934|E001934|M54.50|Low back pain
+DX001935|E001935|I10|Hypertension
+DX001936|E001936|J45.909|Asthma
+DX001937|E001937|M54.50|Low back pain
+DX001938|E001938|J45.909|Asthma
+DX001939|E001939|E11.9|Type 2 diabetes
+DX001940|E001940|N39.0|Urinary tract infection
+DX001941|E001941|I10|Hypertension
+DX001942|E001942|J45.909|Asthma
+DX001943|E001943|I10|Hypertension
+DX001944|E001944|M54.50|Low back pain
+DX001945|E001945|J06.9|Upper respiratory infection
+DX001946|E001946|E11.9|Type 2 diabetes
+DX001947|E001947|J06.9|Upper respiratory infection
+DX001948|E001948|E11.9|Type 2 diabetes
+DX001949|E001949|J45.909|Asthma
+DX001950|E001950|M54.50|Low back pain
+DX001951|E001951|J45.909|Asthma
+DX001952|E001952|I10|Hypertension
+DX001953|E001953|I10|Hypertension
+DX001954|E001954|I10|Hypertension
+DX001955|E001955|J06.9|Upper respiratory infection
+DX001956|E001956|J06.9|Upper respiratory infection
+DX001957|E001957|M54.50|Low back pain
+DX001958|E001958|J45.909|Asthma
+DX001959|E001959|I10|Hypertension
+DX001960|E001960|E11.9|Type 2 diabetes
+DX001961|E001961|N39.0|Urinary tract infection
+DX001962|E001962|J45.909|Asthma
+DX001963|E001963|J06.9|Upper respiratory infection
+DX001964|E001964|E11.9|Type 2 diabetes
+DX001965|E001965|M54.50|Low back pain
+DX001966|E001966|I10|Hypertension
+DX001967|E001967|M54.50|Low back pain
+DX001968|E001968|I10|Hypertension
+DX001969|E001969|I10|Hypertension
+DX001970|E001970|E11.9|Type 2 diabetes
+DX001971|E001971|J06.9|Upper respiratory infection
+DX001972|E001972|I10|Hypertension
+DX001973|E001973|J06.9|Upper respiratory infection
+DX001974|E001974|N39.0|Urinary tract infection
+DX001975|E001975|M54.50|Low back pain
+DX001976|E001976|E11.9|Type 2 diabetes
+DX001977|E001977|J45.909|Asthma
+DX001978|E001978|J06.9|Upper respiratory infection
+DX001979|E001979|I10|Hypertension
+DX001980|E001980|I10|Hypertension
+DX001981|E001981|I10|Hypertension
+DX001982|E001982|M54.50|Low back pain
+DX001983|E001983|I10|Hypertension
+DX001984|E001984|I10|Hypertension
+DX001985|E001985|M54.50|Low back pain
+DX001986|E001986|N39.0|Urinary tract infection
+DX001987|E001987|M54.50|Low back pain
+DX001988|E001988|M54.50|Low back pain
+DX001989|E001989|J06.9|Upper respiratory infection
+DX001990|E001990|N39.0|Urinary tract infection
+DX001991|E001991|M54.50|Low back pain
+DX001992|E001992|J06.9|Upper respiratory infection
+DX001993|E001993|J45.909|Asthma
+DX001994|E001994|I10|Hypertension
+DX001995|E001995|J45.909|Asthma
+DX001996|E001996|J06.9|Upper respiratory infection
+DX001997|E001997|J06.9|Upper respiratory infection
+DX001998|E001998|E11.9|Type 2 diabetes
+DX001999|E001999|N39.0|Urinary tract infection
+DX002000|E002000|J45.909|Asthma
